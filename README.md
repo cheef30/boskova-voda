@@ -122,7 +122,7 @@ Ovi tekstovi i podaci su napisani po opisu, ali ih pre objavljivanja treba potvr
 - [ ] Tačna kvadratura svake vrste kolibe. Upisuje se u `cabins[].area`, npr. `'17 m²'`. Dok je prazno, prikazuje se samo broj osoba.
 - [ ] „Parking ispred” na listi opreme koliba.
 - [ ] Da li se brašno iz vodenice prodaje svaki dan ili samo po dogovoru.
-- [ ] **Domen.** U `index.html` je privremeno upisan `https://boskovavoda.rs/` (canonical, Open Graph, JSON-LD). Zamenite ga pravim domenom pre objavljivanja.
+- [ ] **Domen.** U `index.html` je sada upisana GitHub Pages adresa `https://cheef30.github.io/boskova-voda/` (canonical, Open Graph, JSON-LD). Kad sajt dobije svoj domen, zamenite je na svih 11 mesta (Ctrl+F `cheef30.github.io`).
 - [ ] Na mesto `<!-- ovde idu prave Google recenzije -->` u sekciji Kuhinja mogu da idu prave recenzije sa Google-a, uz dozvolu. Ocena se nigde ne prikazuje.
 
 ---
