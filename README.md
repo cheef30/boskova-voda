@@ -44,7 +44,7 @@ Ovaj link Phobs sam preusmerava na stranu sa dostupnošću za tekući datum, pa 
 
 Fotografije su od vlasnika (sirov materijal je u folderu `slike/`, koji nije u git-u). Obrađene su (ispravljena žuta boja enterijera, kontrast, oštrina) i sačuvane u dve veličine: `assets/img/ime.jpg` (do 2000 px) i `assets/img/thumb/ime.jpg` (900 px, za galeriju i traku „Pogledajte unutra”; pun snimak se otvara u lightbox-u preko `data-full`).
 
-Naslovna smenjuje četiri fotografije (blok `data-slides` u `index.html`). Ako se doda video, ide u `assets/video/hero.mp4` i u `.hero__slides` umesto slika stavlja se `<video autoplay muted loop playsinline poster="assets/img/hero-noc.jpg">`.
+Na naslovnoj ide video (`assets/video/hero-1920.mp4` za računar, `hero-1280.mp4` za telefon), obrađen iz WhatsApp snimka: uklonjene kockice od kompresije i šum, smirene boje, usporen i uvećan na 1920 px. Dok se video učitava, i kad posetilac ima uključeno smanjeno kretanje ili štednju podataka, smenjuju se četiri fotografije (blok `data-slides`). Za zamenu videa dovoljno je da se novi fajlovi sačuvaju pod istim imenima.
 
 ## Domen
 

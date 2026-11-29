@@ -46,6 +46,20 @@
   /* Naslovna: smena fotografija */
   var slides = $$('[data-slides] img');
   var dots = $$('[data-dots] i');
+  var video = $('[data-hero-video]');
+  var conn = navigator.connection || {};
+  var useVideo = video && !reduce && !conn.saveData;
+  var slideTimer = null;
+  if (useVideo) {
+    video.src = video.getAttribute(window.innerWidth > 1100 ? 'data-src-lg' : 'data-src-sm');
+    video.addEventListener('playing', function () {
+      video.classList.add('is-playing');
+      if (slideTimer) clearInterval(slideTimer);
+      dots.forEach(function (d) { d.style.display = 'none'; });
+    }, { once: true });
+    var play = function () { var pr = video.play(); if (pr && pr.catch) pr.catch(function () {}); };
+    if (document.readyState === 'complete') play(); else window.addEventListener('load', play);
+  }
   if (slides.length > 1 && !reduce) {
     var si = 0;
     var next = function () {
@@ -65,7 +79,7 @@
     window.addEventListener('load', function () {
       slides.slice(1).forEach(function (s) { s.loading = 'eager'; });
     });
-    setInterval(function () { if (!document.hidden) next(); }, 7000);
+    slideTimer = setInterval(function () { if (!document.hidden) next(); }, 7000);
   } else {
     dots.forEach(function (d) { d.style.display = 'none'; });
   }
