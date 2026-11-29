@@ -3,123 +3,70 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Etno selo Boškova voda | Domaća kuhinja i drvene kolibe, Ljubiš, Zlatibor</title>
-  <meta name="description" content="Jagnjetina ispod sača, pastrmka iz našeg ribnjaka i šest drvenih koliba pored reke. Etno selo Boškova voda, Gornji Ljubiš na Zlatiboru.">
-  <meta name="theme-color" content="#24342A">
+  <title>Etno selo Boškova voda | Drvene kolibe i domaća kuhinja, Ljubiš, Zlatibor</title>
+  <meta name="description" content="Šest drvenih koliba, teletina ispod sača, pastrmka iz našeg ribnjaka i vodenica koja još melje. Etno selo Boškova voda u Gornjem Ljubišu, 20 km od Zlatibora. Rezervišite online.">
+  <meta name="theme-color" content="#0E1511">
   <link rel="canonical" href="https://cheef30.github.io/boskova-voda/">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="sr_RS">
   <meta property="og:site_name" content="Etno selo Boškova voda">
-  <meta property="og:title" content="Etno selo Boškova voda, Ljubiš na Zlatiboru">
-  <meta property="og:description" content="Jagnjetina ispod sača, pastrmka iz našeg ribnjaka i šest drvenih koliba pored reke.">
+  <meta property="og:title" content="Etno selo Boškova voda · Ljubiš, Zlatibor">
+  <meta property="og:description" content="Drvene kolibe pod zvezdama, sač, pastrmka iz ribnjaka i vodenica potočara. Rezervišite online.">
   <meta property="og:url" content="https://cheef30.github.io/boskova-voda/">
   <meta property="og:image" content="https://cheef30.github.io/boskova-voda/assets/icons/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Etno selo Boškova voda, natpis na krem podlozi">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Etno selo Boškova voda, Ljubiš na Zlatiboru">
-  <meta name="twitter:description" content="Jagnjetina ispod sača, pastrmka iz našeg ribnjaka i šest drvenih koliba pored reke.">
-  <meta name="twitter:image" content="https://cheef30.github.io/boskova-voda/assets/icons/og-image.jpg">
 
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-
-  <link rel="preconnect" href="https://images.unsplash.com">
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/hero-noc.jpg" as="image" fetchpriority="high">
 
-  <link rel="stylesheet" href="assets/css/tokens.css">
-  <link rel="stylesheet" href="assets/css/base.css">
-  <link rel="stylesheet" href="assets/css/layout.css">
-  <link rel="stylesheet" href="assets/css/components.css">
-  <link rel="stylesheet" href="assets/css/sections.css">
-
-  <script>
-    /* Pokret je samo dodatak. Biblioteke se učitavaju samo ako korisnik nije tražio manje pokreta. */
-    (function () {
-      var d = document.documentElement;
-      d.classList.add('js');
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      d.classList.add('motion-pending');
-      var base = 'https://cdn.jsdelivr.net/npm/';
-      var libs = [
-        'gsap@3.15.0/dist/gsap.min.js',
-        'gsap@3.15.0/dist/ScrollTrigger.min.js',
-        'gsap@3.15.0/dist/SplitText.min.js',
-        'lenis@1.3.26/dist/lenis.min.js'
-      ];
-      window.__motionLibs = Promise.all(libs.map(function (src) {
-        return new Promise(function (resolve, reject) {
-          var s = document.createElement('script');
-          s.src = base + src;
-          s.async = false;
-          s.fetchPriority = 'low';
-          s.crossOrigin = 'anonymous';
-          s.onload = resolve;
-          s.onerror = reject;
-          document.head.appendChild(s);
-        });
-      }));
-      setTimeout(function () { d.classList.remove('motion-pending'); }, 1500);
-    })();
-  </script>
-  <script type="module" src="assets/js/main.js"></script>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/js/site.js" defer></script>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Restaurant",
-        "@id": "https://cheef30.github.io/boskova-voda/#restoran",
-        "name": "Etno selo Boškova voda",
-        "url": "https://cheef30.github.io/boskova-voda/",
-        "image": "https://cheef30.github.io/boskova-voda/assets/icons/og-image.jpg",
-        "description": "Seosko domaćinstvo sa restoranom, drvenim kolibama, bazenom i vodenicom u Gornjem Ljubišu na Zlatiboru.",
-        "servesCuisine": ["Domaća srpska kuhinja", "Jela ispod sača", "Riba"],
-        "telephone": ["+381695205777", "+381641565161"],
-        "email": "boskova.voda@gmail.com",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Gornji Ljubiš",
-          "addressRegion": "Zlatibor",
-          "addressCountry": "RS"
-        },
-        "geo": { "@type": "GeoCoordinates", "latitude": 43.62632, "longitude": 19.79596 },
-        "hasMap": "https://www.google.com/maps/search/?api=1&query=43.62632%2C19.79596",
-        "acceptsReservations": true,
-        "sameAs": [
-          "https://www.facebook.com/boskova.voda.5",
-          "https://www.instagram.com/etno_selo_boskova_voda/"
-        ],
-        "department": { "@id": "https://cheef30.github.io/boskova-voda/#kolibe" }
-      },
-      {
         "@type": "LodgingBusiness",
         "@id": "https://cheef30.github.io/boskova-voda/#kolibe",
-        "name": "Kolibe Etno sela Boškova voda",
-        "url": "https://cheef30.github.io/boskova-voda/#kolibe",
-        "description": "Šest drvenih koliba od 17 do 30 m², za dvoje i za četvoro.",
+        "name": "Etno selo Boškova voda",
+        "url": "https://cheef30.github.io/boskova-voda/",
+        "image": "https://cheef30.github.io/boskova-voda/assets/img/hero-noc.jpg",
+        "description": "Šest drvenih koliba od 17 do 30 m², restoran domaće kuhinje, bazen, ribnjak i vodenica u Gornjem Ljubišu na Zlatiboru.",
         "numberOfRooms": 6,
-        "telephone": "+381695205777",
+        "telephone": ["+381695205777", "+381641565161"],
         "email": "boskova.voda@gmail.com",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Gornji Ljubiš",
-          "addressRegion": "Zlatibor",
-          "addressCountry": "RS"
-        },
+        "address": { "@type": "PostalAddress", "addressLocality": "Gornji Ljubiš", "addressRegion": "Zlatibor", "addressCountry": "RS" },
         "geo": { "@type": "GeoCoordinates", "latitude": 43.62632, "longitude": 19.79596 },
         "hasMap": "https://www.google.com/maps/search/?api=1&query=43.62632%2C19.79596",
         "amenityFeature": [
           { "@type": "LocationFeatureSpecification", "name": "Bazen", "value": true },
-          { "@type": "LocationFeatureSpecification", "name": "Dečije igralište i igraonica", "value": true },
-          { "@type": "LocationFeatureSpecification", "name": "Parking", "value": true },
-          { "@type": "LocationFeatureSpecification", "name": "Grejanje na drva", "value": true }
+          { "@type": "LocationFeatureSpecification", "name": "Restoran", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Dečije igralište", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Parking", "value": true }
         ],
-        "parentOrganization": { "@id": "https://cheef30.github.io/boskova-voda/#restoran" }
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "target": "https://secure.phobs.net/booking.php?company_id=9a7e08293f72dd264a668e784a74bc5e&hotel=29f684d79c75b9c561bb0ef9c1ebdd7c"
+        },
+        "sameAs": ["https://www.facebook.com/boskova.voda.5", "https://www.instagram.com/etno_selo_boskova_voda/"]
+      },
+      {
+        "@type": "Restaurant",
+        "@id": "https://cheef30.github.io/boskova-voda/#restoran",
+        "name": "Restoran Etno sela Boškova voda",
+        "servesCuisine": ["Domaća srpska kuhinja", "Jela ispod sača", "Pastrmka"],
+        "telephone": "+381695205777",
+        "acceptsReservations": true,
+        "address": { "@type": "PostalAddress", "addressLocality": "Gornji Ljubiš", "addressRegion": "Zlatibor", "addressCountry": "RS" },
+        "parentOrganization": { "@id": "https://cheef30.github.io/boskova-voda/#kolibe" }
       }
     ]
   }
@@ -128,675 +75,473 @@
 <body>
   <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
 
-  <svg width="0" height="0" class="visually-hidden" aria-hidden="true" focusable="false">
-    <symbol id="wheel" viewBox="0 0 32 32">
-      <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
-        <circle cx="16" cy="16" r="9.5" vector-effect="non-scaling-stroke"/>
-        <circle cx="16" cy="16" r="2.4" vector-effect="non-scaling-stroke"/>
-        <path vector-effect="non-scaling-stroke" d="M16 6.5v19M6.5 16h19M9.3 9.3l13.4 13.4M22.7 9.3 9.3 22.7"/>
-        <path vector-effect="non-scaling-stroke" d="M16 2.6v3.9M16 25.5v3.9M2.6 16h3.9M25.5 16h3.9M6.5 6.5l2.8 2.8M22.7 22.7l2.8 2.8M25.5 6.5l-2.8 2.8M9.3 22.7l-2.8 2.8"/>
-      </g>
-    </symbol>
+  <svg width="0" height="0" class="sr-only" aria-hidden="true" focusable="false">
+    <symbol id="i-wheel" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><circle cx="16" cy="16" r="9.5"/><circle cx="16" cy="16" r="2.4"/><path d="M16 6.5v19M6.5 16h19M9.3 9.3l13.4 13.4M22.7 9.3 9.3 22.7M16 2.6v3.9M16 25.5v3.9M2.6 16h3.9M25.5 16h3.9M6.5 6.5l2.8 2.8M22.7 22.7l2.8 2.8M25.5 6.5l-2.8 2.8M9.3 22.7l-2.8 2.8"/></g></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4M8 13h2M14 13h2M8 16.5h2"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.6l1.4 4.3-1.9 1.3a11 11 0 0 0 6.2 6.2l1.3-1.9 4.3 1.4v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.2-4A8.5 8.5 0 1 1 8.4 19Z"/><path d="M9 8.6c0 3.4 2.6 6.2 6 6.4l1-1.4-1.8-.9-.8.8a4.6 4.6 0 0 1-2.4-2.4l.8-.8-.9-1.8Z"/></g></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></g></symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18.5V6M3 14h18v4.5M21 14v-2.5a3 3 0 0 0-3-3h-7V14"/><circle cx="7" cy="11" r="1.8"/></g></symbol>
+    <symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 21a6 6 0 0 0 6-6c0-4-3-5.5-3.5-9.5C12 7 10 9.5 10.5 12.5 9 12 8.5 10.5 8.5 9.5 7 11 6 13 6 15a6 6 0 0 0 6 6Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shower" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M5 21V7a4 4 0 0 1 8 0"/><path d="M9.5 10h7a3.5 3.5 0 0 0-7 0Z"/><path d="M11 13.5v1M13 14v1M15 13.5v1M12 17v1M14 17.5v1"/></g></symbol>
+    <symbol id="i-tv" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="1.5"/><path d="M9 21h6M9 3l3 3 3-3"/></g></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16.5V12l2-5h12l2 5v4.5H4Z"/><path d="M4 12h16M6 16.5V19M18 16.5V19"/><circle cx="7.5" cy="14.2" r=".6"/><circle cx="16.5" cy="14.2" r=".6"/></g></symbol>
+    <symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 3 6 11h3l-4 6h14l-4-6h3l-6-8ZM12 17v4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="m3.5 6.5 8.5 7 8.5-7"/></g></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
   </svg>
 
-  <!-- 00 Header -->
-  <header class="site-header" data-header>
-    <div class="site-header__inner">
-      <a class="logo" href="#top">
-        <svg class="logo__mark" width="30" height="30" aria-hidden="true" focusable="false"><use href="#wheel"/></svg>
-        <span class="logo__word">Boškova voda</span>
-        <span class="visually-hidden">, etno selo, na početak strane</span>
+  <!-- Header -->
+  <header class="hdr" data-hdr>
+    <div class="hdr__in wrap">
+      <a class="brand" href="#top" aria-label="Boškova voda, na početak">
+        <svg class="brand__mark" width="34" height="34" aria-hidden="true"><use href="#i-wheel"/></svg>
+        <span class="brand__txt"><span class="brand__name">Boškova voda</span><span class="brand__sub">Etno selo · Zlatibor</span></span>
       </a>
-      <nav class="site-nav" aria-label="Glavna navigacija">
-        <ul class="site-nav__list" role="list">
-          <li><a href="#kuhinja">Kuhinja</a></li>
-          <li><a href="#kolibe">Kolibe</a></li>
-          <li><a href="#vodenica">Vodenica</a></li>
-          <li><a href="#kako-do-nas">Kako do nas</a></li>
-        </ul>
+      <nav class="nav" aria-label="Glavna navigacija">
+        <a href="#kolibe">Kolibe</a>
+        <a href="#kuhinja">Kuhinja</a>
+        <a href="#imanje">Imanje</a>
+        <a href="#galerija">Galerija</a>
+        <a href="#kontakt">Kontakt</a>
       </nav>
-      <a class="site-header__tel mono" href="tel:+381695205777" data-bind="phone">069 520 5777</a>
-      <a class="btn btn--ember btn--sm site-header__cta" href="tel:+381695205777" data-bind-href="tel">
-        <span class="btn__label"><span class="btn__text">Rezervišite sto</span><span class="btn__text btn__text--clone" aria-hidden="true">Rezervišite sto</span></span>
+      <a class="hdr__tel" href="tel:+381695205777"><svg width="16" height="16" aria-hidden="true"><use href="#i-phone"/></svg>069 520 5777</a>
+      <a class="btn-book btn-book--sm" href="https://secure.phobs.net/booking.php?company_id=9a7e08293f72dd264a668e784a74bc5e&amp;hotel=29f684d79c75b9c561bb0ef9c1ebdd7c" target="_blank" rel="noopener" data-book>
+        <span class="btn-book__shine" aria-hidden="true"></span>
+        <svg width="17" height="17" aria-hidden="true"><use href="#i-cal"/></svg>
+        <span>Rezervišite</span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-open>Meni</button>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" data-menu-open><span></span><span></span><span class="sr-only">Otvori meni</span></button>
     </div>
   </header>
 
-  <dialog class="mobile-menu" id="mobile-menu" aria-label="Meni" data-mobile-menu>
-    <div class="mobile-menu__top">
-      <span class="logo logo--static" aria-hidden="true">
-        <svg class="logo__mark" width="30" height="30" focusable="false"><use href="#wheel"/></svg>
-        <span class="logo__word">Boškova voda</span>
-      </span>
-      <button class="menu-toggle" type="button" data-menu-close>Zatvori</button>
+  <dialog class="menu" id="menu" aria-label="Meni" data-menu>
+    <div class="menu__top wrap">
+      <span class="brand"><svg class="brand__mark" width="34" height="34" aria-hidden="true"><use href="#i-wheel"/></svg><span class="brand__txt"><span class="brand__name">Boškova voda</span></span></span>
+      <button class="menu__close" type="button" data-menu-close><svg width="26" height="26" aria-hidden="true"><use href="#i-close"/></svg><span class="sr-only">Zatvori meni</span></button>
     </div>
-    <nav aria-label="Meni za telefon">
-      <ul class="mobile-menu__list" role="list">
-        <li><a href="#kuhinja">Kuhinja</a></li>
-        <li><a href="#kolibe">Kolibe</a></li>
-        <li><a href="#vodenica">Vodenica</a></li>
-        <li><a href="#galerija">Galerija</a></li>
-        <li><a href="#kako-do-nas">Kako do nas</a></li>
-        <li><a href="#upit">Upit</a></li>
-      </ul>
+    <nav class="menu__nav wrap" aria-label="Meni">
+      <a href="#kolibe"><i>01</i>Kolibe</a>
+      <a href="#kuhinja"><i>02</i>Kuhinja</a>
+      <a href="#imanje"><i>03</i>Imanje</a>
+      <a href="#galerija"><i>04</i>Galerija</a>
+      <a href="#proslave"><i>05</i>Proslave</a>
+      <a href="#kontakt"><i>06</i>Kontakt</a>
     </nav>
-    <div class="mobile-menu__foot">
-      <a class="btn btn--ember" href="tel:+381695205777">
-        <span class="btn__label"><span class="btn__text">Rezervišite sto</span><span class="btn__text btn__text--clone" aria-hidden="true">Rezervišite sto</span></span>
+    <div class="menu__foot wrap">
+      <a class="btn-book" href="https://secure.phobs.net/booking.php?company_id=9a7e08293f72dd264a668e784a74bc5e&amp;hotel=29f684d79c75b9c561bb0ef9c1ebdd7c" target="_blank" rel="noopener" data-book>
+        <span class="btn-book__shine" aria-hidden="true"></span>
+        <svg width="18" height="18" aria-hidden="true"><use href="#i-cal"/></svg><span>Rezervišite online</span>
       </a>
-      <p class="mono"><a href="tel:+381695205777">069 520 5777</a><br><a href="tel:+381641565161">064 156 5161</a></p>
-      <p class="mobile-menu__addr">Gornji Ljubiš, Zlatibor</p>
+      <p><a href="tel:+381695205777">069 520 5777</a> · <a href="tel:+381641565161">064 156 5161</a></p>
     </div>
   </dialog>
 
   <main id="sadrzaj" tabindex="-1">
 
-    <!-- 01 Hero -->
-    <section class="hero" id="top" aria-labelledby="hero-title" data-hero>
-      <div class="grid hero__grid">
-        <div class="hero__text">
-          <p class="label hero__label">Ljubiš<span class="label__dot" aria-hidden="true">·</span>Zlatibor<span class="label__dot" aria-hidden="true">·</span><span class="mono">43.6263° N</span></p>
-          <div class="hero__body">
-          <h1 class="hero__title display" id="hero-title" data-split><span class="hero__line">Ispod sača</span> <span class="hero__line">se ne <em>žuri</em>.</span></h1>
-          <p class="hero__lede">Kod nas se jagnjetina peče ispod sača, pastrmka dolazi iz našeg ribnjaka, a spava se u drvenim kolibama pored reke.</p>
-          <div class="hero__actions">
-            <a class="btn btn--ember btn--lg" href="tel:+381695205777" data-bind-href="tel">
-              <span class="btn__label"><span class="btn__text">Rezervišite sto</span><span class="btn__text btn__text--clone" aria-hidden="true">Rezervišite sto</span></span>
-              <span class="btn__arrow" aria-hidden="true">→</span>
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__bg" data-parallax="0.25">
+        <img src="assets/img/hero-noc.jpg" alt="Imanje Boškova voda noću, osvetljene drvene kolibe pod zvezdanim nebom" width="2200" height="1048" fetchpriority="high">
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="hero__in wrap">
+        <p class="eyebrow hero__eyebrow" data-rise><span class="eyebrow__line"></span>Etno selo · Gornji Ljubiš · Zlatibor</p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="ln"><span>Vaše mesto</span></span>
+          <span class="ln"><span>pod <em>zvezdama</em>.</span></span>
+        </h1>
+        <p class="hero__lede" data-rise>Šest drvenih koliba na zelenoj livadi, teletina ispod sača, pastrmka iz našeg ribnjaka i vodenica koja još melje. Dvadeset kilometara od Zlatibora, a daleko od svega.</p>
+        <div class="hero__cta" data-rise>
+          <a class="btn-book btn-book--lg" href="https://secure.phobs.net/booking.php?company_id=9a7e08293f72dd264a668e784a74bc5e&amp;hotel=29f684d79c75b9c561bb0ef9c1ebdd7c" target="_blank" rel="noopener" data-book>
+            <span class="btn-book__shine" aria-hidden="true"></span>
+            <svg width="20" height="20" aria-hidden="true"><use href="#i-cal"/></svg>
+            <span>Rezervišite kolibu</span>
+            <svg class="btn-book__arr" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="btn-ghost" href="tel:+381695205777"><svg width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg>Rezervišite sto</a>
+        </div>
+      </div>
+
+      <div class="hero__bar wrap" data-rise>
+        <dl class="hero__facts">
+          <div><dt>Kolibe</dt><dd>6 <small>od 17 do 30 m²</small></dd></div>
+          <div><dt>Do Zlatibora</dt><dd>20 <small>km</small></dd></div>
+          <div><dt>Do Tornika</dt><dd>20 <small>km</small></dd></div>
+          <div><dt>Kuhinja</dt><dd><small class="big">Ispod sača</small></dd></div>
+        </dl>
+        <a class="hero__scroll" href="#uvod" aria-label="Skrolujte dole"><span></span></a>
+      </div>
+    </section>
+
+    <!-- Traka -->
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon__track">
+        <span>Teletina ispod sača</span><svg><use href="#i-wheel"/></svg><span>Sveža pastrmka</span><svg><use href="#i-wheel"/></svg><span>Proja sa vodenice</span><svg><use href="#i-wheel"/></svg><span>Domaće pite</span><svg><use href="#i-wheel"/></svg><span>Zlatiborski kajmak</span><svg><use href="#i-wheel"/></svg><span>Drvene kolibe</span><svg><use href="#i-wheel"/></svg>
+        <span>Teletina ispod sača</span><svg><use href="#i-wheel"/></svg><span>Sveža pastrmka</span><svg><use href="#i-wheel"/></svg><span>Proja sa vodenice</span><svg><use href="#i-wheel"/></svg><span>Domaće pite</span><svg><use href="#i-wheel"/></svg><span>Zlatiborski kajmak</span><svg><use href="#i-wheel"/></svg><span>Drvene kolibe</span><svg><use href="#i-wheel"/></svg>
+      </div>
+    </div>
+
+    <!-- Uvod -->
+    <section class="intro sec" id="uvod" aria-labelledby="uvod-title">
+      <div class="wrap intro__grid">
+        <div class="intro__text">
+          <p class="eyebrow" data-reveal><span class="eyebrow__line"></span>Domaćinstvo Ace Dacovića</p>
+          <h2 class="h2" id="uvod-title" data-reveal>Dobro došli u <em>Ljubiš</em>.</h2>
+          <p class="lead" data-reveal>Na turističkom putu Sirogojno, Stopića pećina, Gostiljski vodopad, u selu kroz koje teče reka Ljubišnica, čeka vas imanje na kome se vreme meri drugačije.</p>
+          <p data-reveal>Dan počinje kod vodenice, dok kamen melje kukuruz za proju. Pastrmku vadimo iz ribnjaka kad je vreme za ručak, a onda se pali sač. Selo je poznato po lekovitom bilju, pečurkama i šumskom voću, a gosti obično sede napolju do kasno, dok se iznad livade ne upale zvezde.</p>
+          <p data-reveal>Bilo da dođete leti ili zimi, kući se vraćate odmorni i puni utisaka.</p>
+          <p class="sign" data-reveal>Aca Dacović<span>domaćin</span></p>
+        </div>
+        <div class="intro__media">
+          <figure class="intro__a frame" data-reveal="img"><img src="assets/img/koliba-6.jpg" alt="Drvena koliba sa kamenim temeljom, na tremu devojke u narodnoj nošnji" width="1300" height="914" loading="lazy"></figure>
+          <figure class="intro__b frame" data-reveal="img" data-parallax="-0.08"><img src="assets/img/g12.jpg" alt="Dečak na konju, pored njega dvojica muškaraca, na livadi ispred kolibe" width="1400" height="862" loading="lazy"></figure>
+          <div class="intro__badge" data-reveal>
+            <svg width="40" height="40" aria-hidden="true"><use href="#i-wheel"/></svg>
+            <span>Vodenica<br>potočara</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kolibe -->
+    <section class="cabins sec theme-dark" id="kolibe" aria-labelledby="kolibe-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <div>
+            <p class="eyebrow" data-reveal><span class="eyebrow__line"></span>01 · Smeštaj</p>
+            <h2 class="h2" id="kolibe-title" data-reveal>Ostanite i <em>prespavajte</em>.</h2>
+          </div>
+          <p class="sec-head__lede" data-reveal>Šest drvenih koliba, od 17 do 30 m². Svaka ima bračni krevet, moderno kupatilo i grejanje na drva, a pogled sa trema ide preko livade do šume.</p>
+        </header>
+
+        <div class="cabins__grid">
+          <article class="cabin" data-reveal>
+            <a class="cabin__media" href="https://secure.phobs.net/booking.php?company_id=9a7e08293f72dd264a668e784a74bc5e&amp;hotel=29f684d79c75b9c561bb0ef9c1ebdd7c" target="_blank" rel="noopener" data-book tabindex="-1" aria-hidden="true">
+              <img src="assets/img/koliba-2.jpg" alt="" width="1300" height="914" loading="lazy">
+              <span class="cabin__tag">2 osobe</span>
             </a>
-            <a class="link-arrow" href="#kolibe">Pogledajte kolibe<span class="link-arrow__icon" aria-hidden="true">→</span></a>
-          </div>
-          </div>
-        </div>
-        <figure class="hero__media photo" data-reveal="hero" data-render="img:hero"><!-- render:img:hero h:113e8vi --><picture><source media="(max-width: 959px)" srcset="https://images.unsplash.com/photo-1632154693951-b21bd8a12fbc?w=480&amp;h=480&amp;fit=crop&amp;crop=focalpoint&amp;q=55&amp;auto=format 480w, https://images.unsplash.com/photo-1632154693951-b21bd8a12fbc?w=640&amp;h=640&amp;fit=crop&amp;crop=focalpoint&amp;q=55&amp;auto=format 640w, https://images.unsplash.com/photo-1632154693951-b21bd8a12fbc?w=800&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=55&amp;auto=format 800w, https://images.unsplash.com/photo-1632154693951-b21bd8a12fbc?w=1200&amp;h=1200&amp;fit=crop&amp;crop=focalpoint&amp;q=55&amp;auto=format 1200w, https://images.unsplash.com/photo-1632154693951-b21bd8a12fbc?w=1600&amp;h=1600&amp;fit=crop&amp;crop=focalpoint&amp;q=55&amp;auto=format 1600w, https://images.unsplash.com/photo-1632154693951-b21bd8a12fbc?w=2200&amp;h=2200&amp;fit=crop&amp;crop=focalpoint&amp;q=55&amp;auto=format 2200w" sizes="100vw"><img class="photo__img" src="https://images.unsplash.com/photo-1632154693951-b21bd8a12fbc?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1632154693951-b21bd8a12fbc?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1632154693951-b21bd8a12fbc?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1632154693951-b21bd8a12fbc?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1632154693951-b21bd8a12fbc?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1632154693951-b21bd8a12fbc?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1632154693951-b21bd8a12fbc?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 960px) 58vw, 100vw" alt="Gvozdeni sud sa poklopcem stoji u vatri, napolju na travi" width="1200" height="1500" fetchpriority="high" decoding="async" style="object-position:50% 55%"></picture><!-- /render:img:hero --></figure>
-      </div>
-      <div class="grid">
-        <ul class="hero__facts label" role="list">
-          <li>6 drvenih koliba</li>
-          <li>Pastrmka iz našeg ribnjaka</li>
-          <li>Preko 1400 recenzija</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- 02 Uvod -->
-    <section class="section intro" id="uvod" aria-labelledby="uvod-title">
-      <div class="grid intro__grid">
-        <h2 class="visually-hidden" id="uvod-title">Dan kod nas</h2>
-        <div class="intro__words">
-        <blockquote class="intro__quote display">
-          <p>Dan kod nas počinje kod vodenice, dok kamen melje kukuruz za proju. Pastrmku vadimo iz ribnjaka kad je vreme za ručak. Onda se pali sač. Gosti sede napolju i ostanu do kasno.</p>
-        </blockquote>
-        <p class="intro__sign label">Domaćinstvo Ace Dacovića</p>
-        </div>
-        <figure class="intro__media photo" data-reveal data-render="img:sto"><!-- render:img:sto h:dm935t --><img class="photo__img" src="https://images.unsplash.com/photo-1728454978607-3244e9c011dd?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1728454978607-3244e9c011dd?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1728454978607-3244e9c011dd?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1728454978607-3244e9c011dd?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1728454978607-3244e9c011dd?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1728454978607-3244e9c011dd?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1728454978607-3244e9c011dd?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 960px) 34vw, 100vw" alt="Stolovi u hladu velikog drveta, pored kamene kuće" width="1200" height="1500" loading="lazy" decoding="async" style="object-position:50% 50%"><!-- /render:img:sto --></figure>
-      </div>
-    </section>
-
-    <!-- 03 Kuhinja -->
-    <section class="section kitchen theme-forest" id="kuhinja" aria-labelledby="kuhinja-title">
-      <div class="grid kitchen__grid">
-        <header class="section-head kitchen__head">
-            <p class="label"><span class="label__num mono">01</span>Kuhinja</p>
-            <h2 class="display h2" id="kuhinja-title">Šta ima za <em>ručak</em>.</h2>
-            <p class="section-head__lede">Gosti nam često pišu da su kod nas jeli najbolju hranu na celom Zlatiboru. Mi samo kuvamo kako znamo. Polako, na žaru i u zemljanom loncu.</p>
-            <!-- ovde idu prave Google recenzije -->
-        </header>
-        <div class="kitchen__menu">
-          <div class="menu" data-render="menu"><!-- render:menu h:1g8gv4j -->
-      <div class="menu__group" data-menu-group="0" id="jelovnik-sac">
-        <figure class="menu__inline-photo photo photo--frame">
-          <img class="photo__img" src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=480&amp;h=360&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=640&amp;h=480&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=800&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=1600&amp;h=1200&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=2200&amp;h=1650&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 960px) 1px, 92vw" alt="Pečeno meso se seče na drvenoj dasci" width="1200" height="900" loading="lazy" decoding="async" style="object-position:50% 50%">
-        </figure>
-        <h3 class="menu__group-title">Ispod sača</h3>
-        <ul class="menu__list" role="list">
-          
-          <li class="menu__item">
-            <p class="menu__dish">Jagnjetina ispod sača</p>
-            <p class="menu__note">Peče se polako, pod žarom, dok ne pusti sok.</p>
-          </li>
-          <li class="menu__item">
-            <p class="menu__dish">Teletina ispod sača</p>
-            <p class="menu__note">Isti žar, isti poklopac. Samo malo više strpljenja.</p>
-          </li>
-        </ul>
-      </div>
-      <div class="menu__group" data-menu-group="1" id="jelovnik-ribnjak">
-        <figure class="menu__inline-photo photo photo--frame">
-          <img class="photo__img" src="https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=480&amp;h=360&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=640&amp;h=480&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=800&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=1600&amp;h=1200&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=2200&amp;h=1650&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 960px) 1px, 92vw" alt="Dve pastrmke na tanjiru, na staroj drvenoj ploči" width="1200" height="900" loading="lazy" decoding="async" style="object-position:50% 50%">
-        </figure>
-        <h3 class="menu__group-title">Iz ribnjaka</h3>
-        <ul class="menu__list" role="list">
-          
-          <li class="menu__item">
-            <p class="menu__dish">Kalifornijska pastrmka</p>
-            <p class="menu__note">Iz naših ribnjaka na Ljubišnici. Do stola stiže sveža.</p>
-          </li>
-        </ul>
-      </div>
-      <div class="menu__group" data-menu-group="2" id="jelovnik-lonac">
-        <figure class="menu__inline-photo photo photo--frame">
-          <img class="photo__img" src="https://images.unsplash.com/photo-1773209927898-a0a7e0a13125?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1773209927898-a0a7e0a13125?w=480&amp;h=360&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1773209927898-a0a7e0a13125?w=640&amp;h=480&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1773209927898-a0a7e0a13125?w=800&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1773209927898-a0a7e0a13125?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1773209927898-a0a7e0a13125?w=1600&amp;h=1200&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1773209927898-a0a7e0a13125?w=2200&amp;h=1650&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 960px) 1px, 92vw" alt="Zemljani lonci puni kuvanog jela, sa ljutim papričicama" width="1200" height="900" loading="lazy" decoding="async" style="object-position:50% 50%">
-        </figure>
-        <h3 class="menu__group-title">Iz zemljanog lonca</h3>
-        <ul class="menu__list" role="list">
-          
-          <li class="menu__item">
-            <p class="menu__dish">Kupus iz zemljanog lonca</p>
-            <p class="menu__note">Kuva se dugo. Tako je najbolji.</p>
-          </li>
-        </ul>
-      </div>
-      <div class="menu__group" data-menu-group="3" id="jelovnik-pocetak">
-        <figure class="menu__inline-photo photo photo--frame">
-          <img class="photo__img" src="https://images.unsplash.com/photo-1767124664944-2df3dcb7a83d?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1767124664944-2df3dcb7a83d?w=480&amp;h=360&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1767124664944-2df3dcb7a83d?w=640&amp;h=480&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1767124664944-2df3dcb7a83d?w=800&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1767124664944-2df3dcb7a83d?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1767124664944-2df3dcb7a83d?w=1600&amp;h=1200&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1767124664944-2df3dcb7a83d?w=2200&amp;h=1650&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 960px) 1px, 92vw" alt="Presek pite sa sirom, kore su zlatne i hrskave" width="1200" height="900" loading="lazy" decoding="async" style="object-position:50% 50%">
-        </figure>
-        <h3 class="menu__group-title">Za početak</h3>
-        <ul class="menu__list" role="list">
-          
-          <li class="menu__item">
-            <p class="menu__dish">Zlatiborski sir i kajmak</p>
-            <p class="menu__note">Prvo na stolu, dok se ostalo još peče.</p>
-          </li>
-          <li class="menu__item">
-            <p class="menu__dish">Proja od našeg brašna</p>
-            <p class="menu__note">Kukuruzno brašno je samleveno u našoj vodenici.</p>
-          </li>
-          <li class="menu__item">
-            <p class="menu__dish">Domaće pite</p>
-            <p class="menu__note">Pitajte šta je danas izašlo iz rerne.</p>
-          </li>
-        </ul>
-      </div>
-      <div class="menu__group" data-menu-group="4" id="jelovnik-pice">
-        <figure class="menu__inline-photo photo photo--frame">
-          <img class="photo__img" src="https://images.unsplash.com/photo-1774627779551-689ff6596753?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1774627779551-689ff6596753?w=480&amp;h=360&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1774627779551-689ff6596753?w=640&amp;h=480&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1774627779551-689ff6596753?w=800&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1774627779551-689ff6596753?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1774627779551-689ff6596753?w=1600&amp;h=1200&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1774627779551-689ff6596753?w=2200&amp;h=1650&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 960px) 1px, 92vw" alt="Dve čaše rakije na drvenom stolu, napolju" width="1200" height="900" loading="lazy" decoding="async" style="object-position:50% 50%">
-        </figure>
-        <h3 class="menu__group-title">Za piće</h3>
-        <ul class="menu__list menu__list--plain" role="list">
-          
-          <li class="menu__item">
-            <p class="menu__dish">Domaća rakija</p>
-            
-          </li>
-          <li class="menu__item">
-            <p class="menu__dish">Domaća vina</p>
-            
-          </li>
-          <li class="menu__item">
-            <p class="menu__dish">Pivo i sokovi</p>
-            
-          </li>
-        </ul>
-      </div>
-      <p class="menu__more">Na jelovniku su još predjela, čorbe, jela sa roštilja i salate.</p><!-- /render:menu --></div>
-          <div class="kitchen__cta">
-            <p class="kitchen__note" data-bind="sacNote">Za sač je najbolje da nas pozovete dan ranije.</p>
-            <a class="btn btn--ember btn--lg" href="tel:+381695205777" data-bind-href="tel">
-              <span class="btn__label"><span class="btn__text">Pozovite za sto</span><span class="btn__text btn__text--clone" aria-hidden="true">Pozovite za sto</span></span>
-              <span class="btn__arrow" aria-hidden="true">→</span>
-            </a>
-            <a class="kitchen__tel mono" href="tel:+381695205777" data-bind="phone">069 520 5777</a>
-          </div>
-        </div>
-        <figure class="kitchen__frame menu-frame photo" data-render="menu-frame"><!-- render:menu-frame h:ipn9uq --><div class="menu-frame__slide is-active" data-menu-slide="0"><img class="photo__img" src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 960px) 46vw, 1px" alt="Pečeno meso se seče na drvenoj dasci" width="1200" height="1500" loading="lazy" decoding="async" style="object-position:50% 50%"></div><div class="menu-frame__slide" data-menu-slide="1"><img class="photo__img" src="https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 960px) 46vw, 1px" alt="Dve pastrmke na tanjiru, na staroj drvenoj ploči" width="1200" height="1500" loading="lazy" decoding="async" style="object-position:50% 50%"></div><div class="menu-frame__slide" data-menu-slide="2"><img class="photo__img" src="https://images.unsplash.com/photo-1773209927898-a0a7e0a13125?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1773209927898-a0a7e0a13125?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1773209927898-a0a7e0a13125?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1773209927898-a0a7e0a13125?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1773209927898-a0a7e0a13125?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1773209927898-a0a7e0a13125?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1773209927898-a0a7e0a13125?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 960px) 46vw, 1px" alt="Zemljani lonci puni kuvanog jela, sa ljutim papričicama" width="1200" height="1500" loading="lazy" decoding="async" style="object-position:50% 50%"></div><div class="menu-frame__slide" data-menu-slide="3"><img class="photo__img" src="https://images.unsplash.com/photo-1767124664944-2df3dcb7a83d?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1767124664944-2df3dcb7a83d?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1767124664944-2df3dcb7a83d?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1767124664944-2df3dcb7a83d?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1767124664944-2df3dcb7a83d?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1767124664944-2df3dcb7a83d?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1767124664944-2df3dcb7a83d?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 960px) 46vw, 1px" alt="Presek pite sa sirom, kore su zlatne i hrskave" width="1200" height="1500" loading="lazy" decoding="async" style="object-position:50% 50%"></div><div class="menu-frame__slide" data-menu-slide="4"><img class="photo__img" src="https://images.unsplash.com/photo-1774627779551-689ff6596753?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1774627779551-689ff6596753?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1774627779551-689ff6596753?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1774627779551-689ff6596753?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1774627779551-689ff6596753?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1774627779551-689ff6596753?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1774627779551-689ff6596753?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 960px) 46vw, 1px" alt="Dve čaše rakije na drvenom stolu, napolju" width="1200" height="1500" loading="lazy" decoding="async" style="object-position:50% 50%"></div><figcaption class="menu-frame__caption mono" aria-hidden="true"><span class="menu-frame__cap is-active" data-menu-cap="0">Ispod sača</span><span class="menu-frame__cap" data-menu-cap="1">Iz ribnjaka</span><span class="menu-frame__cap" data-menu-cap="2">Iz zemljanog lonca</span><span class="menu-frame__cap" data-menu-cap="3">Za početak</span><span class="menu-frame__cap" data-menu-cap="4">Za piće</span></figcaption><!-- /render:menu-frame --></figure>
-      </div>
-    </section>
-
-    <!-- 04 Ribnjak i reka -->
-    <section class="river" id="ribnjak" aria-labelledby="ribnjak-title">
-      <figure class="river__media photo" data-parallax data-render="img:ribnjak"><!-- render:img:ribnjak h:1fif46d --><img class="photo__img" src="https://images.unsplash.com/photo-1556828139-f201a948e668?w=1200&amp;h=709&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1556828139-f201a948e668?w=480&amp;h=284&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1556828139-f201a948e668?w=640&amp;h=378&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1556828139-f201a948e668?w=800&amp;h=473&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1556828139-f201a948e668?w=1200&amp;h=709&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1556828139-f201a948e668?w=1600&amp;h=945&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1556828139-f201a948e668?w=2200&amp;h=1300&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="100vw" alt="Planinska reka teče preko kamenja kroz zelenu šumu" width="2200" height="1300" loading="lazy" decoding="async" style="object-position:50% 50%"><!-- /render:img:ribnjak --></figure>
-      <div class="grid river__grid">
-        <div class="river__card">
-          <p class="label"><span class="label__num mono">02</span>Ribnjak</p>
-          <h2 class="display h3" id="ribnjak-title">Ribnjak na <em>Ljubišnici</em>.</h2>
-          <p>Kalifornijsku pastrmku gajimo sami, u ribnjacima na reci Ljubišnici. Iz vode ide pravo u kuhinju.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 05 Vodenica -->
-    <section class="section mill" id="vodenica" aria-labelledby="vodenica-title">
-      <div class="grid mill__grid">
-        <figure class="mill__media photo" data-reveal data-parallax data-render="img:vodenica"><!-- render:img:vodenica h:1mdljhk --><img class="photo__img" src="https://images.unsplash.com/photo-1653415126483-4f51f26bca3b?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1653415126483-4f51f26bca3b?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1653415126483-4f51f26bca3b?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1653415126483-4f51f26bca3b?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1653415126483-4f51f26bca3b?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1653415126483-4f51f26bca3b?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1653415126483-4f51f26bca3b?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 50vw, 92vw" alt="Voda pada na drveni točak stare vodenice" width="1200" height="1500" loading="lazy" decoding="async" style="object-position:60% 50%"><!-- /render:img:vodenica --></figure>
-        <div class="mill__text">
-          <svg class="mill__wheel" aria-hidden="true" focusable="false"><use href="#wheel"/></svg>
-          <p class="label"><span class="label__num mono">03</span>Vodenica</p>
-          <h2 class="display h2" id="vodenica-title">Vodenica još <em>melje</em>.</h2>
-          <p>Na vodi nam radi stara vodenica potočara. Kamen se okreće sporo i melje brašno. Od tog brašna je proja koju jedete kod nas.</p>
-          <ol class="flours" role="list">
-            <li><span class="mono">01</span>Integralno brašno</li>
-            <li><span class="mono">02</span>Kukuruzno, za proju</li>
-            <li><span class="mono">03</span>Heljdino</li>
-          </ol>
-          <p class="mill__take display">Brašno možete da ponesete kući.</p>
-          <p class="mill__small">Pitajte za njega kad dođete na ručak.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 06 Kolibe -->
-    <section class="section cabins" id="kolibe" aria-labelledby="kolibe-title" data-cabins>
-      <div class="cabins__pin">
-        <div class="grid cabins__head">
-          <header class="section-head">
-            <p class="label"><span class="label__num mono">04</span>Kolibe</p>
-            <h2 class="display h2" id="kolibe-title">Ostanite i prespavajte.</h2>
-          </header>
-          <p class="cabins__lede">Imamo šest drvenih koliba, od 17 do 30 m². Dve su za dvoje, četiri za četvoro. U svakoj je moderno kupatilo, a grejanje je na struju i na drva.</p>
-        </div>
-        <div class="cabins__viewport" data-cabins-viewport tabindex="0" role="region" aria-label="Kolibe, pomerajte bočno">
-          <ul class="cabins__track" role="list" data-render="cabins" data-cabins-track><!-- render:cabins h:hh7tgh -->
-      <li class="cabin" data-cabin="koliba-2">
-        <figure class="cabin__photo photo photo--frame">
-          <img class="photo__img" src="https://images.unsplash.com/photo-1769859228347-739f86098a49?w=1200&amp;h=1600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1769859228347-739f86098a49?w=480&amp;h=640&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1769859228347-739f86098a49?w=640&amp;h=853&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1769859228347-739f86098a49?w=800&amp;h=1067&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1769859228347-739f86098a49?w=1200&amp;h=1600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1769859228347-739f86098a49?w=1600&amp;h=2133&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1769859228347-739f86098a49?w=2200&amp;h=2933&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 78vw" alt="Drvena koliba u šumi, uveče, prozori su osvetljeni" width="900" height="1200" loading="lazy" decoding="async" style="object-position:50% 50%">
-        </figure>
-        <div class="cabin__body">
-          <p class="cabin__meta mono">01<span>Dve kolibe</span><span>za 2 osobe</span></p>
-          <h3 class="cabin__title">Kolibe za dvoje</h3>
-          <p class="cabin__text">Bračni krevet, kupatilo sa tušem i grejanje na drva. Za dvoje je taman.</p>
-          <a class="link-arrow" href="#upit" data-inquiry="koliba" data-inquiry-detail="Koliba za dvoje">
-            Pitajte za termine<span class="visually-hidden">: kolibe za dvoje</span><span class="link-arrow__icon" aria-hidden="true">→</span>
-          </a>
-        </div>
-      </li>
-      <li class="cabin" data-cabin="koliba-4">
-        <figure class="cabin__photo photo photo--frame">
-          <img class="photo__img" src="https://images.unsplash.com/photo-1610486870542-70d0062d150f?w=1200&amp;h=1600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1610486870542-70d0062d150f?w=480&amp;h=640&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1610486870542-70d0062d150f?w=640&amp;h=853&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1610486870542-70d0062d150f?w=800&amp;h=1067&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1610486870542-70d0062d150f?w=1200&amp;h=1600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1610486870542-70d0062d150f?w=1600&amp;h=2133&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1610486870542-70d0062d150f?w=2200&amp;h=2933&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 78vw" alt="Drvena koliba na livadi, u daljini planine" width="900" height="1200" loading="lazy" decoding="async" style="object-position:62% 50%">
-        </figure>
-        <div class="cabin__body">
-          <p class="cabin__meta mono">02<span>Četiri kolibe</span><span>za 4 osobe</span></p>
-          <h3 class="cabin__title">Kolibe za četvoro</h3>
-          <p class="cabin__text">Bračni krevet i pomoćni ležajevi. Ima mesta za celu porodicu.</p>
-          <a class="link-arrow" href="#upit" data-inquiry="koliba" data-inquiry-detail="Koliba za četvoro">
-            Pitajte za termine<span class="visually-hidden">: kolibe za četvoro</span><span class="link-arrow__icon" aria-hidden="true">→</span>
-          </a>
-        </div>
-      </li>
-      <li class="cabin" data-cabin="koliba-kuhinja">
-        <figure class="cabin__photo photo photo--frame">
-          <img class="photo__img" src="https://images.unsplash.com/photo-1631941392209-70cad44ecfb7?w=1200&amp;h=1600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1631941392209-70cad44ecfb7?w=480&amp;h=640&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1631941392209-70cad44ecfb7?w=640&amp;h=853&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1631941392209-70cad44ecfb7?w=800&amp;h=1067&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1631941392209-70cad44ecfb7?w=1200&amp;h=1600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1631941392209-70cad44ecfb7?w=1600&amp;h=2133&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1631941392209-70cad44ecfb7?w=2200&amp;h=2933&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 78vw" alt="Unutrašnjost drvene kolibe sa pećom na drva i foteljom" width="900" height="1200" loading="lazy" decoding="async" style="object-position:50% 50%">
-        </figure>
-        <div class="cabin__body">
-          <p class="cabin__meta mono">03<span>Jedna koliba</span><span>za 4 osobe</span></p>
-          <h3 class="cabin__title">Koliba sa kuhinjom</h3>
-          <p class="cabin__text">Jedna od koliba za četvoro ima i mini kuhinju. Za kafu ujutru, na svoj način.</p>
-          <a class="link-arrow" href="#upit" data-inquiry="koliba" data-inquiry-detail="Koliba sa kuhinjom">
-            Pitajte za termine<span class="visually-hidden">: koliba sa kuhinjom</span><span class="link-arrow__icon" aria-hidden="true">→</span>
-          </a>
-        </div>
-      </li>
-      <li class="cabin cabin--list">
-        <div class="cabin__body">
-          <p class="cabin__meta mono">04<span>U svakoj kolibi</span></p>
-          <h3 class="cabin__title">Šta vas čeka unutra</h3>
-          <ul class="amenities" role="list">
-            <li>Bračni krevet</li><li>Pomoćni ležajevi</li><li>Moderno kupatilo sa tušem</li><li>Kablovska televizija</li><li>Grejanje na struju i na drva</li><li>Parking ispred</li>
-          </ul>
-          <p class="cabin__price">Pozovite za cenu i slobodne termine.</p>
-          <a class="link-arrow" href="tel:+381695205777">
-            069 520 5777<span class="link-arrow__icon" aria-hidden="true">→</span>
-          </a>
-        </div>
-      </li><!-- /render:cabins --></ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- 07 Leto na imanju -->
-    <section class="section summer" id="leto" aria-labelledby="leto-title">
-      <div class="grid summer__grid">
-        <div class="summer__text">
-          <p class="label"><span class="label__num mono">05</span>Leto na imanju</p>
-          <h2 class="display h2" id="leto-title">Leto se provodi napolju.</h2>
-          <p>Deca trče po travi, a igralište i igraonica su odmah tu. Odrasli su kraj bazena, na ležaljkama. Za to vreme se sprema ručak.</p>
-          <ul class="ledger" role="list">
-            <li>Veliki bazen sa popločanom terasom</li>
-            <li>Par koraka od restorana</li>
-            <li>Dečije igralište i igraonica</li>
-            <li>Odbojka na travi</li>
-          </ul>
-        </div>
-        <figure class="summer__a photo" data-reveal data-render="img:bazen"><!-- render:img:bazen h:a9903i --><img class="photo__img" src="https://images.unsplash.com/photo-1652878856832-887df545cb0c?w=1200&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.95&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1652878856832-887df545cb0c?w=480&amp;h=320&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.95&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1652878856832-887df545cb0c?w=640&amp;h=426&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.95&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1652878856832-887df545cb0c?w=800&amp;h=533&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.95&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1652878856832-887df545cb0c?w=1200&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.95&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1652878856832-887df545cb0c?w=1600&amp;h=1066&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.95&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1652878856832-887df545cb0c?w=2200&amp;h=1466&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.95&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 58vw, 100vw" alt="Bazen u travi, okružen visokim drvećem" width="1600" height="1066" loading="lazy" decoding="async" style="object-position:50% 50%"><!-- /render:img:bazen --></figure>
-        <figure class="summer__b photo" data-reveal data-render="img:igraliste"><!-- render:img:igraliste h:1ocznv --><img class="photo__img" src="https://images.unsplash.com/photo-1763745806076-dbb99c886c9b?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1763745806076-dbb99c886c9b?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1763745806076-dbb99c886c9b?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1763745806076-dbb99c886c9b?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1763745806076-dbb99c886c9b?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1763745806076-dbb99c886c9b?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1763745806076-dbb99c886c9b?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 25vw, 60vw" alt="Drveno dečije igralište na travi u predvečerje" width="1000" height="1250" loading="lazy" decoding="async" style="object-position:50% 50%"><!-- /render:img:igraliste --></figure>
-        <figure class="summer__c photo" data-reveal data-render="img:odbojka"><!-- render:img:odbojka h:ei30oi --><img class="photo__img" src="https://images.unsplash.com/photo-1597486349836-ceea69aafe24?w=1200&amp;h=1200&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1597486349836-ceea69aafe24?w=480&amp;h=480&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1597486349836-ceea69aafe24?w=640&amp;h=640&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1597486349836-ceea69aafe24?w=800&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1597486349836-ceea69aafe24?w=1200&amp;h=1200&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1597486349836-ceea69aafe24?w=1600&amp;h=1600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1597486349836-ceea69aafe24?w=2200&amp;h=2200&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 25vw, 46vw" alt="Čvor na mreži, iza je travnati teren" width="1000" height="1000" loading="lazy" decoding="async" style="object-position:50% 50%"><!-- /render:img:odbojka --></figure>
-      </div>
-    </section>
-
-    <!-- 08 Galerija -->
-    <section class="section gallery" id="galerija" aria-labelledby="galerija-title">
-      <div class="grid gallery__head">
-        <p class="label"><span class="label__num mono">06</span>Galerija</p>
-        <h2 class="display h3" id="galerija-title">Sa imanja.</h2>
-        <button class="gallery__toggle mono" type="button" aria-pressed="false" data-strip-toggle>Zaustavi traku</button>
-      </div>
-      <div class="strip" data-strip data-render="gallery"><!-- render:gallery h:juojnn --><ul class="strip__track" role="list">
-        <li class="strip__item strip__item--tall">
-          <button class="strip__btn" type="button" data-gallery-index="0">
-            <span class="visually-hidden">Uvećaj fotografiju 1 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1785603103953-471d9149f30e?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1785603103953-471d9149f30e?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1785603103953-471d9149f30e?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1785603103953-471d9149f30e?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1785603103953-471d9149f30e?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1785603103953-471d9149f30e?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1785603103953-471d9149f30e?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Sto napolju, pogled na zelena brda i stene" width="1000" height="1250" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item">
-          <button class="strip__btn" type="button" data-gallery-index="1">
-            <span class="visually-hidden">Uvećaj fotografiju 2 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1629314387502-9bc947be577d?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1629314387502-9bc947be577d?w=480&amp;h=360&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1629314387502-9bc947be577d?w=640&amp;h=480&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1629314387502-9bc947be577d?w=800&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1629314387502-9bc947be577d?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1629314387502-9bc947be577d?w=1600&amp;h=1200&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1629314387502-9bc947be577d?w=2200&amp;h=1650&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Meso sa roštilja i povrće na drvenoj dasci" width="1200" height="900" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item">
-          <button class="strip__btn" type="button" data-gallery-index="2">
-            <span class="visually-hidden">Uvećaj fotografiju 3 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1594577008658-5c3d1b24e4f5?w=1200&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1594577008658-5c3d1b24e4f5?w=480&amp;h=320&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1594577008658-5c3d1b24e4f5?w=640&amp;h=427&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1594577008658-5c3d1b24e4f5?w=800&amp;h=533&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1594577008658-5c3d1b24e4f5?w=1200&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1594577008658-5c3d1b24e4f5?w=1600&amp;h=1067&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1594577008658-5c3d1b24e4f5?w=2200&amp;h=1467&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Zeleni brežuljci u jutarnjoj magli" width="1200" height="800" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item strip__item--tall">
-          <button class="strip__btn" type="button" data-gallery-index="3">
-            <span class="visually-hidden">Uvećaj fotografiju 4 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1630062822223-a64f88e49c0d?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1630062822223-a64f88e49c0d?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1630062822223-a64f88e49c0d?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1630062822223-a64f88e49c0d?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1630062822223-a64f88e49c0d?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1630062822223-a64f88e49c0d?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1630062822223-a64f88e49c0d?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Drveni sto sa cvećem u hladu, iza je klupa na travi" width="1000" height="1250" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item strip__item--tall">
-          <button class="strip__btn" type="button" data-gallery-index="4">
-            <span class="visually-hidden">Uvećaj fotografiju 5 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1659543343287-337a28a731ff?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1659543343287-337a28a731ff?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1659543343287-337a28a731ff?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1659543343287-337a28a731ff?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1659543343287-337a28a731ff?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1659543343287-337a28a731ff?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1659543343287-337a28a731ff?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Stari drveni točak vodenice pored kuće" width="1000" height="1250" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item">
-          <button class="strip__btn" type="button" data-gallery-index="5">
-            <span class="visually-hidden">Uvećaj fotografiju 6 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1782676574335-bf2933962dc0?w=1200&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1782676574335-bf2933962dc0?w=480&amp;h=320&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1782676574335-bf2933962dc0?w=640&amp;h=427&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1782676574335-bf2933962dc0?w=800&amp;h=533&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1782676574335-bf2933962dc0?w=1200&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1782676574335-bf2933962dc0?w=1600&amp;h=1067&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1782676574335-bf2933962dc0?w=2200&amp;h=1467&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Magla u dolinama između brda, u svitanje" width="1200" height="800" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item strip__item--tall">
-          <button class="strip__btn" type="button" data-gallery-index="6">
-            <span class="visually-hidden">Uvećaj fotografiju 7 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1650826857019-8be2191d64f7?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1650826857019-8be2191d64f7?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1650826857019-8be2191d64f7?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1650826857019-8be2191d64f7?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1650826857019-8be2191d64f7?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1650826857019-8be2191d64f7?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1650826857019-8be2191d64f7?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Okrugao hleb na kariranoj krpi" width="1000" height="1250" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item">
-          <button class="strip__btn" type="button" data-gallery-index="7">
-            <span class="visually-hidden">Uvećaj fotografiju 8 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1788303415736-69936bb6f3f8?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1788303415736-69936bb6f3f8?w=480&amp;h=360&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1788303415736-69936bb6f3f8?w=640&amp;h=480&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1788303415736-69936bb6f3f8?w=800&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1788303415736-69936bb6f3f8?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1788303415736-69936bb6f3f8?w=1600&amp;h=1200&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1788303415736-69936bb6f3f8?w=2200&amp;h=1650&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Dve ribe se peku nad otvorenom vatrom" width="1200" height="900" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item">
-          <button class="strip__btn" type="button" data-gallery-index="8">
-            <span class="visually-hidden">Uvećaj fotografiju 9 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1645207290529-5f38c583e579?w=1200&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1645207290529-5f38c583e579?w=480&amp;h=320&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1645207290529-5f38c583e579?w=640&amp;h=427&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1645207290529-5f38c583e579?w=800&amp;h=533&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1645207290529-5f38c583e579?w=1200&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1645207290529-5f38c583e579?w=1600&amp;h=1067&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1645207290529-5f38c583e579?w=2200&amp;h=1467&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Ovce pasu na brdu" width="1200" height="800" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item strip__item--tall">
-          <button class="strip__btn" type="button" data-gallery-index="9">
-            <span class="visually-hidden">Uvećaj fotografiju 10 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1694150314864-714ae37a4d14?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1694150314864-714ae37a4d14?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1694150314864-714ae37a4d14?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1694150314864-714ae37a4d14?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1694150314864-714ae37a4d14?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1694150314864-714ae37a4d14?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1694150314864-714ae37a4d14?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Drveni stolovi i stolice ispod krošnji" width="1000" height="1250" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item">
-          <button class="strip__btn" type="button" data-gallery-index="10">
-            <span class="visually-hidden">Uvećaj fotografiju 11 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1736965068880-1ec938f99fd5?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1736965068880-1ec938f99fd5?w=480&amp;h=360&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1736965068880-1ec938f99fd5?w=640&amp;h=480&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1736965068880-1ec938f99fd5?w=800&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1736965068880-1ec938f99fd5?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1736965068880-1ec938f99fd5?w=1600&amp;h=1200&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1736965068880-1ec938f99fd5?w=2200&amp;h=1650&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Drvena kućica u dolini, jesen je i drveće je žuto" width="1200" height="900" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item strip__item--tall">
-          <button class="strip__btn" type="button" data-gallery-index="11">
-            <span class="visually-hidden">Uvećaj fotografiju 12 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1766589152283-560b6d0d0fb6?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1766589152283-560b6d0d0fb6?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1766589152283-560b6d0d0fb6?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1766589152283-560b6d0d0fb6?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1766589152283-560b6d0d0fb6?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1766589152283-560b6d0d0fb6?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1766589152283-560b6d0d0fb6?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Pečena jagnjeća rebra na drvenom stolu" width="1000" height="1250" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item strip__item--tall" aria-hidden="true">
-          <button class="strip__btn" type="button" data-gallery-index="0" tabindex="-1">
-            <span class="visually-hidden">Uvećaj fotografiju 1 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1785603103953-471d9149f30e?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1785603103953-471d9149f30e?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1785603103953-471d9149f30e?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1785603103953-471d9149f30e?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1785603103953-471d9149f30e?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1785603103953-471d9149f30e?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1785603103953-471d9149f30e?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Sto napolju, pogled na zelena brda i stene" width="1000" height="1250" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item" aria-hidden="true">
-          <button class="strip__btn" type="button" data-gallery-index="1" tabindex="-1">
-            <span class="visually-hidden">Uvećaj fotografiju 2 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1629314387502-9bc947be577d?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1629314387502-9bc947be577d?w=480&amp;h=360&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1629314387502-9bc947be577d?w=640&amp;h=480&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1629314387502-9bc947be577d?w=800&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1629314387502-9bc947be577d?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1629314387502-9bc947be577d?w=1600&amp;h=1200&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1629314387502-9bc947be577d?w=2200&amp;h=1650&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Meso sa roštilja i povrće na drvenoj dasci" width="1200" height="900" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item" aria-hidden="true">
-          <button class="strip__btn" type="button" data-gallery-index="2" tabindex="-1">
-            <span class="visually-hidden">Uvećaj fotografiju 3 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1594577008658-5c3d1b24e4f5?w=1200&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1594577008658-5c3d1b24e4f5?w=480&amp;h=320&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1594577008658-5c3d1b24e4f5?w=640&amp;h=427&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1594577008658-5c3d1b24e4f5?w=800&amp;h=533&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1594577008658-5c3d1b24e4f5?w=1200&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1594577008658-5c3d1b24e4f5?w=1600&amp;h=1067&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1594577008658-5c3d1b24e4f5?w=2200&amp;h=1467&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Zeleni brežuljci u jutarnjoj magli" width="1200" height="800" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item strip__item--tall" aria-hidden="true">
-          <button class="strip__btn" type="button" data-gallery-index="3" tabindex="-1">
-            <span class="visually-hidden">Uvećaj fotografiju 4 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1630062822223-a64f88e49c0d?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1630062822223-a64f88e49c0d?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1630062822223-a64f88e49c0d?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1630062822223-a64f88e49c0d?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1630062822223-a64f88e49c0d?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1630062822223-a64f88e49c0d?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1630062822223-a64f88e49c0d?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Drveni sto sa cvećem u hladu, iza je klupa na travi" width="1000" height="1250" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item strip__item--tall" aria-hidden="true">
-          <button class="strip__btn" type="button" data-gallery-index="4" tabindex="-1">
-            <span class="visually-hidden">Uvećaj fotografiju 5 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1659543343287-337a28a731ff?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1659543343287-337a28a731ff?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1659543343287-337a28a731ff?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1659543343287-337a28a731ff?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1659543343287-337a28a731ff?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1659543343287-337a28a731ff?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1659543343287-337a28a731ff?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Stari drveni točak vodenice pored kuće" width="1000" height="1250" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item" aria-hidden="true">
-          <button class="strip__btn" type="button" data-gallery-index="5" tabindex="-1">
-            <span class="visually-hidden">Uvećaj fotografiju 6 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1782676574335-bf2933962dc0?w=1200&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1782676574335-bf2933962dc0?w=480&amp;h=320&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1782676574335-bf2933962dc0?w=640&amp;h=427&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1782676574335-bf2933962dc0?w=800&amp;h=533&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1782676574335-bf2933962dc0?w=1200&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1782676574335-bf2933962dc0?w=1600&amp;h=1067&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1782676574335-bf2933962dc0?w=2200&amp;h=1467&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Magla u dolinama između brda, u svitanje" width="1200" height="800" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item strip__item--tall" aria-hidden="true">
-          <button class="strip__btn" type="button" data-gallery-index="6" tabindex="-1">
-            <span class="visually-hidden">Uvećaj fotografiju 7 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1650826857019-8be2191d64f7?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1650826857019-8be2191d64f7?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1650826857019-8be2191d64f7?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1650826857019-8be2191d64f7?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1650826857019-8be2191d64f7?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1650826857019-8be2191d64f7?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1650826857019-8be2191d64f7?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Okrugao hleb na kariranoj krpi" width="1000" height="1250" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item" aria-hidden="true">
-          <button class="strip__btn" type="button" data-gallery-index="7" tabindex="-1">
-            <span class="visually-hidden">Uvećaj fotografiju 8 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1788303415736-69936bb6f3f8?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1788303415736-69936bb6f3f8?w=480&amp;h=360&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1788303415736-69936bb6f3f8?w=640&amp;h=480&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1788303415736-69936bb6f3f8?w=800&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1788303415736-69936bb6f3f8?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1788303415736-69936bb6f3f8?w=1600&amp;h=1200&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1788303415736-69936bb6f3f8?w=2200&amp;h=1650&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Dve ribe se peku nad otvorenom vatrom" width="1200" height="900" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item" aria-hidden="true">
-          <button class="strip__btn" type="button" data-gallery-index="8" tabindex="-1">
-            <span class="visually-hidden">Uvećaj fotografiju 9 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1645207290529-5f38c583e579?w=1200&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1645207290529-5f38c583e579?w=480&amp;h=320&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1645207290529-5f38c583e579?w=640&amp;h=427&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1645207290529-5f38c583e579?w=800&amp;h=533&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1645207290529-5f38c583e579?w=1200&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1645207290529-5f38c583e579?w=1600&amp;h=1067&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1645207290529-5f38c583e579?w=2200&amp;h=1467&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Ovce pasu na brdu" width="1200" height="800" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item strip__item--tall" aria-hidden="true">
-          <button class="strip__btn" type="button" data-gallery-index="9" tabindex="-1">
-            <span class="visually-hidden">Uvećaj fotografiju 10 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1694150314864-714ae37a4d14?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1694150314864-714ae37a4d14?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1694150314864-714ae37a4d14?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1694150314864-714ae37a4d14?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1694150314864-714ae37a4d14?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1694150314864-714ae37a4d14?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1694150314864-714ae37a4d14?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Drveni stolovi i stolice ispod krošnji" width="1000" height="1250" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item" aria-hidden="true">
-          <button class="strip__btn" type="button" data-gallery-index="10" tabindex="-1">
-            <span class="visually-hidden">Uvećaj fotografiju 11 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1736965068880-1ec938f99fd5?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1736965068880-1ec938f99fd5?w=480&amp;h=360&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1736965068880-1ec938f99fd5?w=640&amp;h=480&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1736965068880-1ec938f99fd5?w=800&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1736965068880-1ec938f99fd5?w=1200&amp;h=900&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1736965068880-1ec938f99fd5?w=1600&amp;h=1200&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1736965068880-1ec938f99fd5?w=2200&amp;h=1650&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Drvena kućica u dolini, jesen je i drveće je žuto" width="1200" height="900" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li>
-        <li class="strip__item strip__item--tall" aria-hidden="true">
-          <button class="strip__btn" type="button" data-gallery-index="11" tabindex="-1">
-            <span class="visually-hidden">Uvećaj fotografiju 12 od 12: </span>
-            <img class="photo__img" src="https://images.unsplash.com/photo-1766589152283-560b6d0d0fb6?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format" srcset="https://images.unsplash.com/photo-1766589152283-560b6d0d0fb6?w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 480w, https://images.unsplash.com/photo-1766589152283-560b6d0d0fb6?w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 640w, https://images.unsplash.com/photo-1766589152283-560b6d0d0fb6?w=800&amp;h=1000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 800w, https://images.unsplash.com/photo-1766589152283-560b6d0d0fb6?w=1200&amp;h=1500&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1200w, https://images.unsplash.com/photo-1766589152283-560b6d0d0fb6?w=1600&amp;h=2000&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 1600w, https://images.unsplash.com/photo-1766589152283-560b6d0d0fb6?w=2200&amp;h=2750&amp;fit=crop&amp;crop=focalpoint&amp;q=65&amp;auto=format 2200w" sizes="(min-width: 900px) 30vw, 70vw" alt="Pečena jagnjeća rebra na drvenom stolu" width="1000" height="1250" loading="lazy" decoding="async" style="object-position:50% 50%">
-          </button>
-        </li></ul><!-- /render:gallery --></div>
-    </section>
-
-    <!-- 09 Poklon i proslave -->
-    <section class="section gifts" id="poklon" aria-labelledby="poklon-title">
-      <div class="grid">
-        <header class="section-head gifts__head">
-          <p class="label"><span class="label__num mono">07</span>Poklon i proslave</p>
-          <h2 class="display h2" id="poklon-title">Ručak za poklon, sto za slavlje.</h2>
-        </header>
-        <article class="gift gift--dark theme-forest" aria-labelledby="vaucer-title">
-          <h3 class="gift__title display" id="vaucer-title">Poklonite vaučer.</h3>
-          <p>Za nekoga ko voli dobru hranu. Vaučer dogovaramo telefonom, a vi birate kome ćete ga dati.</p>
-          <div class="gift__foot">
-            <a class="link-arrow" href="tel:+381695205777" data-bind-href="tel">Pozovite za vaučer<span class="link-arrow__icon" aria-hidden="true">→</span></a>
-            <span class="mono gift__tel" data-bind="phone">069 520 5777</span>
-          </div>
-        </article>
-        <article class="gift" aria-labelledby="proslave-title">
-          <h3 class="gift__title display" id="proslave-title">Proslave i doček Nove godine.</h3>
-          <p>Porodično slavlje ili doček kod nas. Javite datum i koliko vas ima, pa dogovaramo meni i sto.</p>
-          <div class="gift__foot">
-            <a class="link-arrow" href="#upit" data-inquiry="proslava">Pošaljite upit za proslavu<span class="link-arrow__icon" aria-hidden="true">→</span></a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 10 Kako do nas -->
-    <section class="section directions" id="kako-do-nas" aria-labelledby="kako-title">
-      <div class="grid directions__grid">
-        <div class="directions__text">
-          <p class="label"><span class="label__num mono">08</span>Kako do nas</p>
-          <h2 class="display h2" id="kako-title">Put vodi kroz Ljubiš.</h2>
-          <address class="directions__addr">
-            Etno selo Boškova voda<br>
-            Gornji Ljubiš, Zlatibor
-          </address>
-          <p class="directions__dist">Oko 20 km od centra Zlatibora i skijališta Tornik.</p>
-          <h3 class="label directions__sub">Kako stići</h3>
-          <div data-render="directions"><!-- render:directions h:12z79y9 --><ol class="steps" role="list">
-          <li class="steps__item">Iz pravca Užica vozite do Bele zemlje.</li><li class="steps__item">Kod Bele zemlje skrenite levo, ka Stopića pećini i Sirogojnu.</li><li class="steps__item">Lokalnim putem nastavite kroz Ljubiš, do Gornjeg Ljubiša.</li>
-        </ol><!-- /render:directions --></div>
-          <h3 class="label directions__sub">U blizini</h3>
-          <ul class="nearby" role="list" data-render="nearby"><!-- render:nearby h:1t9r0td --><li>Sirogojno</li><li>Stopića pećina</li><li>Gostiljski vodopad</li><!-- /render:nearby --></ul>
-          <div class="coords">
-            <span class="coords__value mono" data-coords>43.62632, 19.79596</span>
-            <button class="coords__copy" type="button" data-copy-coords>Kopiraj</button>
-            <span class="coords__status" role="status" aria-live="polite" data-copy-status></span>
-          </div>
-        </div>
-        <div class="directions__map">
-          <div class="map">
-            <iframe class="map__frame" title="Mapa: Etno selo Boškova voda, Gornji Ljubiš" src="https://www.google.com/maps?q=43.62632,19.79596&amp;z=13&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" width="800" height="900"></iframe>
-          </div>
-          <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=43.62632%2C19.79596" target="_blank" rel="noopener">
-            <span class="btn__label"><span class="btn__text">Otvori u mapama</span><span class="btn__text btn__text--clone" aria-hidden="true">Otvori u mapama</span></span>
-            <span class="btn__arrow" aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 11 Upit -->
-    <section class="section inquiry" id="upit" aria-labelledby="upit-title" data-inquiry-section>
-      <div class="grid inquiry__grid">
-        <header class="section-head inquiry__head">
-          <p class="label"><span class="label__num mono">09</span>Upit</p>
-          <h2 class="display h2" id="upit-title">Javite se, dogovorićemo se.</h2>
-          <p class="section-head__lede">Najbrže je telefonom. Ako vam je lakše, popunite ovo i poruka će otići na WhatsApp.</p>
-          <p class="inquiry__phones mono"><a href="tel:+381695205777">069 520 5777</a><br><a href="tel:+381641565161">064 156 5161</a></p>
-        </header>
-
-        <form class="form" novalidate data-form>
-          <div class="field">
-            <label class="field__label" for="f-name">Ime</label>
-            <input class="field__input" id="f-name" name="name" type="text" autocomplete="name" aria-describedby="f-name-err">
-            <p class="field__error" id="f-name-err" aria-live="polite"></p>
-          </div>
-          <div class="field">
-            <label class="field__label" for="f-phone">Telefon <span class="field__req">obavezno</span></label>
-            <input class="field__input" id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="f-phone-err">
-            <p class="field__error" id="f-phone-err" aria-live="polite"></p>
-          </div>
-          <fieldset class="field field--full segment">
-            <legend class="field__label">Šta vas zanima</legend>
-            <div class="segment__options" data-render="interests"><!-- render:interests h:wbu3w6 -->
-            <label class="segment__option">
-              <input type="radio" name="interest" value="sto" checked>
-              <span>Sto</span>
-            </label>
-            <label class="segment__option">
-              <input type="radio" name="interest" value="koliba">
-              <span>Koliba</span>
-            </label>
-            <label class="segment__option">
-              <input type="radio" name="interest" value="proslava">
-              <span>Proslava</span>
-            </label>
-            <label class="segment__option">
-              <input type="radio" name="interest" value="vaucer">
-              <span>Vaučer</span>
-            </label><!-- /render:interests --></div>
-          </fieldset>
-          <div class="field">
-            <label class="field__label" for="f-date">Datum</label>
-            <input class="field__input" id="f-date" name="date" type="date" aria-describedby="f-date-err">
-            <p class="field__error" id="f-date-err" aria-live="polite"></p>
-          </div>
-          <div class="field">
-            <label class="field__label" for="f-guests">Broj osoba</label>
-            <div class="stepper">
-              <button class="stepper__btn" type="button" data-step="-1" aria-controls="f-guests"><span aria-hidden="true">−</span><span class="visually-hidden">Jedna osoba manje</span></button>
-              <input class="stepper__input mono" id="f-guests" name="guests" type="number" min="1" max="200" value="2" inputmode="numeric">
-              <button class="stepper__btn" type="button" data-step="1" aria-controls="f-guests"><span aria-hidden="true">+</span><span class="visually-hidden">Jedna osoba više</span></button>
+            <div class="cabin__body">
+              <p class="cabin__num">01 · Dve kolibe</p>
+              <h3 class="cabin__title">Koliba za dvoje</h3>
+              <p>Bračni krevet, kupatilo sa tušem i peć na drva. Mala, topla i taman za dvoje.</p>
+              <a class="cabin__link" href="https://secure.phobs.net/booking.php?company_id=9a7e08293f72dd264a668e784a74bc5e&amp;hotel=29f684d79c75b9c561bb0ef9c1ebdd7c" target="_blank" rel="noopener" data-book>Proverite termine<svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </div>
+          </article>
+          <article class="cabin cabin--feat" data-reveal>
+            <a class="cabin__media" href="https://secure.phobs.net/booking.php?company_id=9a7e08293f72dd264a668e784a74bc5e&amp;hotel=29f684d79c75b9c561bb0ef9c1ebdd7c" target="_blank" rel="noopener" data-book tabindex="-1" aria-hidden="true">
+              <img src="assets/img/koliba-1.jpg" alt="" width="1300" height="914" loading="lazy">
+              <span class="cabin__tag">4 osobe</span>
+            </a>
+            <div class="cabin__body">
+              <p class="cabin__num">02 · Četiri kolibe</p>
+              <h3 class="cabin__title">Koliba za četvoro</h3>
+              <p>Bračni krevet i pomoćni ležajevi. Ima mesta za celu porodicu, a deca su odmah na travi.</p>
+              <a class="cabin__link" href="https://secure.phobs.net/booking.php?company_id=9a7e08293f72dd264a668e784a74bc5e&amp;hotel=29f684d79c75b9c561bb0ef9c1ebdd7c" target="_blank" rel="noopener" data-book>Proverite termine<svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="cabin" data-reveal>
+            <a class="cabin__media" href="https://secure.phobs.net/booking.php?company_id=9a7e08293f72dd264a668e784a74bc5e&amp;hotel=29f684d79c75b9c561bb0ef9c1ebdd7c" target="_blank" rel="noopener" data-book tabindex="-1" aria-hidden="true">
+              <img src="assets/img/koliba-5.jpg" alt="" width="1300" height="914" loading="lazy">
+              <span class="cabin__tag">4 osobe</span>
+            </a>
+            <div class="cabin__body">
+              <p class="cabin__num">03 · Jedna koliba</p>
+              <h3 class="cabin__title">Koliba sa kuhinjom</h3>
+              <p>Jedna od koliba za četvoro ima i mini kuhinju. Za jutarnju kafu, na svoj način.</p>
+              <a class="cabin__link" href="https://secure.phobs.net/booking.php?company_id=9a7e08293f72dd264a668e784a74bc5e&amp;hotel=29f684d79c75b9c561bb0ef9c1ebdd7c" target="_blank" rel="noopener" data-book>Proverite termine<svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+
+        <ul class="amen" role="list" data-reveal>
+          <li><svg aria-hidden="true"><use href="#i-bed"/></svg>Bračni krevet i pomoćni ležajevi</li>
+          <li><svg aria-hidden="true"><use href="#i-shower"/></svg>Moderno kupatilo sa tušem</li>
+          <li><svg aria-hidden="true"><use href="#i-fire"/></svg>Grejanje na struju i na drva</li>
+          <li><svg aria-hidden="true"><use href="#i-tv"/></svg>Kablovska televizija</li>
+          <li><svg aria-hidden="true"><use href="#i-car"/></svg>Parking za goste</li>
+          <li><svg aria-hidden="true"><use href="#i-tree"/></svg>Livada, šuma i reka</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Rezervacija -->
+    <section class="booking" aria-labelledby="booking-title">
+      <div class="booking__bg" data-parallax="0.18"><img src="assets/img/g19.jpg" alt="" width="1400" height="862" loading="lazy"></div>
+      <div class="booking__shade" aria-hidden="true"></div>
+      <div class="wrap booking__in">
+        <div class="booking__card" data-reveal>
+          <svg class="booking__mark" width="46" height="46" aria-hidden="true"><use href="#i-wheel"/></svg>
+          <p class="eyebrow eyebrow--center">Online rezervacija</p>
+          <h2 class="h2" id="booking-title">Izaberite datume.<br><em>Mi ložimo vatru.</em></h2>
+          <p>Slobodne kolibe i cene vidite odmah, a rezervaciju potvrđujete u par koraka, preko sigurnog Phobs sistema.</p>
+          <a class="btn-book btn-book--xl" href="https://secure.phobs.net/booking.php?company_id=9a7e08293f72dd264a668e784a74bc5e&amp;hotel=29f684d79c75b9c561bb0ef9c1ebdd7c" target="_blank" rel="noopener" data-book>
+            <span class="btn-book__shine" aria-hidden="true"></span>
+            <svg width="22" height="22" aria-hidden="true"><use href="#i-cal"/></svg>
+            <span>Proverite slobodne termine</span>
+            <svg class="btn-book__arr" width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <ul class="booking__trust" role="list">
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#i-lock"/></svg>Sigurna rezervacija</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#i-cal"/></svg>Dostupnost uživo</li>
+            <li><svg width="16" height="16" aria-hidden="true"><use href="#i-phone"/></svg>Ili pozovite 069 520 5777</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kuhinja -->
+    <section class="kitchen sec" id="kuhinja" aria-labelledby="kuhinja-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <div>
+            <p class="eyebrow" data-reveal><span class="eyebrow__line"></span>02 · Restoran domaće kuhinje</p>
+            <h2 class="h2" id="kuhinja-title" data-reveal>Šta ima za <em>ručak</em>.</h2>
           </div>
-          <div class="field field--full">
-            <label class="field__label" for="f-msg">Poruka</label>
-            <textarea class="field__input field__input--area" id="f-msg" name="message" rows="4"></textarea>
+          <p class="sec-head__lede" data-reveal>Kuvamo kako znamo: polako, na žaru i u zemljanom loncu. Zlatiborski specijaliteti, vrhunski kvalitet i pristupačne cene.</p>
+        </header>
+
+        <div class="kitchen__grid">
+          <figure class="kitchen__hero frame" data-reveal="img">
+            <img src="assets/img/sac.jpg" alt="Meso sa krompirom ispod sača u zemljanoj posudi i salata od paradajza" width="1300" height="731" loading="lazy">
+            <figcaption>Teletina ispod sača</figcaption>
+          </figure>
+
+          <div class="carte" data-reveal>
+            <div class="carte__group">
+              <h3 class="carte__title">Ispod sača</h3>
+              <ul role="list">
+                <li><span class="carte__dish">Teletina ispod sača</span><span class="carte__note">Peče se polako, pod žarom, dok ne pusti sok.</span></li>
+                <li><span class="carte__dish">Jagnjetina ispod sača</span><span class="carte__note">Isti žar, isti poklopac. Malo više strpljenja.</span></li>
+              </ul>
+            </div>
+            <div class="carte__group">
+              <h3 class="carte__title">Iz ribnjaka i lonca</h3>
+              <ul role="list">
+                <li><span class="carte__dish">Kalifornijska pastrmka</span><span class="carte__note">Iz naših ribnjaka na Ljubišnici, pravo u kuhinju.</span></li>
+                <li><span class="carte__dish">Kupus iz zemljanog lonca</span><span class="carte__note">Kuva se dugo. Tako je najbolji.</span></li>
+              </ul>
+            </div>
+            <div class="carte__group">
+              <h3 class="carte__title">Za početak</h3>
+              <ul role="list">
+                <li><span class="carte__dish">Zlatiborski sir i kajmak</span></li>
+                <li><span class="carte__dish">Proja od našeg brašna</span><span class="carte__note">Kukuruz samleven u našoj vodenici.</span></li>
+                <li><span class="carte__dish">Domaće pite</span></li>
+              </ul>
+            </div>
+            <p class="carte__more">Na jelovniku su još predjela, čorbe, jela sa roštilja i salate. Uz to domaća rakija, domaća vina, pivo i sokovi.</p>
+            <p class="carte__note-sac"><svg width="18" height="18" aria-hidden="true"><use href="#i-fire"/></svg>Za sač je najbolje da nas pozovete dan ranije.</p>
+            <a class="btn-line" href="tel:+381695205777"><svg width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg>Rezervišite sto · 069 520 5777</a>
           </div>
-          <div class="form__actions field--full">
-            <button class="btn btn--ember btn--lg" type="submit">
-              <span class="btn__label"><span class="btn__text">Pošalji na WhatsApp</span><span class="btn__text btn__text--clone" aria-hidden="true">Pošalji na WhatsApp</span></span>
-              <span class="btn__arrow" aria-hidden="true">→</span>
-            </button>
-            <button class="btn btn--ghost btn--lg" type="button" data-sms>
-              <span class="btn__label"><span class="btn__text">Pošalji SMS</span><span class="btn__text btn__text--clone" aria-hidden="true">Pošalji SMS</span></span>
-            </button>
-            <p class="form__alt">ili pišite na <a href="mailto:boskova.voda@gmail.com" data-bind="email">boskova.voda@gmail.com</a></p>
+        </div>
+
+        <div class="kitchen__strip">
+          <figure class="frame" data-reveal="img"><img src="assets/img/pastrmka.jpg" alt="Pečena pastrmka sa limunom na tanjiru" width="1000" height="714" loading="lazy"><figcaption>Pastrmka</figcaption></figure>
+          <figure class="frame" data-reveal="img"><img src="assets/img/trpeza.jpg" alt="Postavljen sto sa pitama, sirom i domaćim jelima" width="1300" height="914" loading="lazy"><figcaption>Domaća trpeza</figcaption></figure>
+          <figure class="frame" data-reveal="img"><img src="assets/img/restoran-svece.jpg" alt="Restoran uveče, stolovi sa svećama i crvenim stolnjacima" width="1300" height="914" loading="lazy"><figcaption>Restoran uveče</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Imanje -->
+    <section class="estate sec theme-cream" id="imanje" aria-labelledby="imanje-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <div>
+            <p class="eyebrow" data-reveal><span class="eyebrow__line"></span>03 · Imanje</p>
+            <h2 class="h2" id="imanje-title" data-reveal>Voda, kamen i <em>livada</em>.</h2>
           </div>
-          <p class="form__status field--full" role="status" aria-live="polite" data-form-status></p>
-        </form>
+          <p class="sec-head__lede" data-reveal>Kroz imanje teče Ljubišnica. Na njoj su ribnjaci, bazen i stara vodenica, a oko svega trava do kolena i šuma.</p>
+        </header>
+
+        <article class="feature" data-reveal>
+          <figure class="feature__media frame" data-reveal="img"><img src="assets/img/vodenica.jpg" alt="Drvena vodenica potočara nad potokom, sa natpisom za brašno" width="1400" height="984" loading="lazy"></figure>
+          <div class="feature__text">
+            <p class="feature__num">I</p>
+            <h3 class="h3">Vodenica još <em>melje</em>.</h3>
+            <p>Na vodi radi stara vodenica potočara. Kamen se okreće sporo i melje brašno, a od tog brašna je proja koju jedete kod nas.</p>
+            <ul class="ticks" role="list"><li>Integralno brašno</li><li>Kukuruzno, za proju</li><li>Heljdino</li></ul>
+            <p class="feature__small">Brašno možete da ponesete kući. Pitajte za njega kad dođete na ručak.</p>
+          </div>
+        </article>
+
+        <article class="feature feature--rev" data-reveal>
+          <figure class="feature__media frame" data-reveal="img"><img src="assets/img/bazen.jpg" alt="Veliki bazen u travi sa pogledom na kolibe i brda" width="1400" height="984" loading="lazy"></figure>
+          <div class="feature__text">
+            <p class="feature__num">II</p>
+            <h3 class="h3">Leto se provodi <em>napolju</em>.</h3>
+            <p>Veliki bazen sa popločanom terasom je par koraka od restorana. Deca trče po travi, igralište i igraonica su odmah tu, a za to vreme se sprema ručak.</p>
+            <ul class="ticks" role="list"><li>Bazen sa ležaljkama</li><li>Dečije igralište i igraonica</li><li>Odbojka i badminton na travi</li></ul>
+          </div>
+        </article>
+
+        <article class="feature" data-reveal>
+          <figure class="feature__media frame" data-reveal="img"><img src="assets/img/g20.jpg" alt="Kolibe pod snegom, sunce probija kroz oblake" width="1400" height="862" loading="lazy"></figure>
+          <div class="feature__text">
+            <p class="feature__num">III</p>
+            <h3 class="h3">Zimi pucketa <em>peć</em>.</h3>
+            <p>Kad padne sneg, imanje utihne. Skijalište Tornik je na dvadesetak kilometara, a uveče vas čeka toplo jelo i koliba zagrejana na drva.</p>
+            <ul class="ticks" role="list"><li>Tornik na 20 km</li><li>Grejanje na drva</li><li>Doček Nove godine</li></ul>
+          </div>
+        </article>
+
+        <div class="estate__ribnjak" data-reveal>
+          <figure class="frame" data-reveal="img"><img src="assets/img/g16.jpg" alt="Ribnjak na Ljubišnici sa belim patkama" width="1400" height="862" loading="lazy"></figure>
+          <div>
+            <h3 class="h3">Ribnjak na <em>Ljubišnici</em>.</h3>
+            <p>Kalifornijsku pastrmku gajimo sami, u ribnjacima na reci. Iz vode ide pravo u kuhinju.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galerija -->
+    <section class="gallery sec theme-dark" id="galerija" aria-labelledby="galerija-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <div>
+            <p class="eyebrow" data-reveal><span class="eyebrow__line"></span>04 · Galerija</p>
+            <h2 class="h2" id="galerija-title" data-reveal>Sa <em>imanja</em>.</h2>
+          </div>
+          <p class="sec-head__lede" data-reveal>Leto, zima i sve između. Kliknite na fotografiju da je otvorite.</p>
+        </header>
+        <ul class="masonry" role="list" data-gallery>
+          <li><button type="button"><img src="assets/img/g04.jpg" alt="Kolibe na livadi, gosti šetaju" width="1400" height="862" loading="lazy"></button></li>
+          <li><button type="button"><img src="assets/img/restoran-3.jpg" alt="Unutrašnjost restorana sa drvenim stolom i cvećem" width="1100" height="825" loading="lazy"></button></li>
+          <li><button type="button"><img src="assets/img/g02.jpg" alt="Folklor na livadi ispred kolibe" width="1400" height="862" loading="lazy"></button></li>
+          <li><button type="button"><img src="assets/img/bazen-2.jpg" alt="Gosti se kupaju u bazenu" width="1100" height="825" loading="lazy"></button></li>
+          <li><button type="button"><img src="assets/img/g19.jpg" alt="Kolibe pod snegom" width="1400" height="862" loading="lazy"></button></li>
+          <li><button type="button"><img src="assets/img/cvece.jpg" alt="Cveće u saksiji, iza su kolibe na livadi" width="1100" height="825" loading="lazy"></button></li>
+          <li><button type="button"><img src="assets/img/g05.jpg" alt="Koliba sa zelenim tremom i cvećem" width="1400" height="862" loading="lazy"></button></li>
+          <li><button type="button"><img src="assets/img/restoran.jpg" alt="Restoran sa kariranim stolnjacima" width="1300" height="914" loading="lazy"></button></li>
+          <li><button type="button"><img src="assets/img/g17.jpg" alt="Odbojka na travi ispred koliba" width="1400" height="862" loading="lazy"></button></li>
+          <li><button type="button"><img src="assets/img/dvoriste.jpg" alt="Drvena kuća sa složenim drvima" width="1100" height="825" loading="lazy"></button></li>
+          <li><button type="button"><img src="assets/img/g10.jpg" alt="Koliba na sprat na zelenoj padini" width="1400" height="862" loading="lazy"></button></li>
+          <li><button type="button"><img src="assets/img/sto-dugi.jpg" alt="Dugačak postavljen sto za proslavu" width="1100" height="825" loading="lazy"></button></li>
+          <li><button type="button"><img src="assets/img/g11.jpg" alt="Kućica sa cvećem i kamenom stazom" width="1400" height="862" loading="lazy"></button></li>
+          <li><button type="button"><img src="assets/img/g21.jpg" alt="Gosti u snegu ispred koliba" width="1400" height="862" loading="lazy"></button></li>
+          <li><button type="button"><img src="assets/img/vodenica-2.jpg" alt="Vodenica nad potokom" width="900" height="1080" loading="lazy"></button></li>
+          <li><button type="button"><img src="assets/img/g08.jpg" alt="Restoran sa suncobranima na livadi" width="1400" height="862" loading="lazy"></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <dialog class="lightbox" data-lightbox aria-label="Fotografija">
+      <button class="lightbox__close" type="button" data-lb-close><svg width="26" height="26" aria-hidden="true"><use href="#i-close"/></svg><span class="sr-only">Zatvori</span></button>
+      <button class="lightbox__nav lightbox__nav--prev" type="button" data-lb-prev><svg width="26" height="26" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only">Prethodna</span></button>
+      <figure class="lightbox__fig"><img alt="" data-lb-img><figcaption data-lb-cap></figcaption></figure>
+      <button class="lightbox__nav lightbox__nav--next" type="button" data-lb-next><svg width="26" height="26" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only">Sledeća</span></button>
+    </dialog>
+
+    <!-- Proslave i vaučer -->
+    <section class="events" id="proslave" aria-labelledby="proslave-title">
+      <div class="events__bg" data-parallax="0.15"><img src="assets/img/proslava.jpg" alt="" width="2000" height="952" loading="lazy"></div>
+      <div class="events__shade" aria-hidden="true"></div>
+      <div class="wrap events__in">
+        <p class="eyebrow" data-reveal><span class="eyebrow__line"></span>05 · Proslave i pokloni</p>
+        <h2 class="h2" id="proslave-title" data-reveal>Sto za slavlje,<br><em>ručak za poklon</em>.</h2>
+        <div class="events__cards">
+          <article class="ecard" data-reveal>
+            <h3 class="h3">Proslave i doček Nove godine</h3>
+            <p>Porodično slavlje, rođendan ili doček kod nas. Kompletna organizacija: javite datum i broj gostiju, a meni i sto dogovaramo zajedno.</p>
+            <a class="cabin__link" href="#kontakt" data-interest="proslava">Pošaljite upit<svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+          <article class="ecard ecard--gold" data-reveal>
+            <h3 class="h3">Poklon vaučer</h3>
+            <p>Za nekoga ko voli dobru hranu i mir. Vaučer za ručak ili boravak dogovaramo telefonom, a vi birate kome ćete ga pokloniti.</p>
+            <a class="cabin__link" href="#kontakt" data-interest="vaucer">Naručite vaučer<svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontakt i lokacija -->
+    <section class="contact sec theme-cream" id="kontakt" aria-labelledby="kontakt-title">
+      <div class="wrap contact__grid">
+        <div class="contact__info">
+          <p class="eyebrow" data-reveal><span class="eyebrow__line"></span>06 · Kontakt i dolazak</p>
+          <h2 class="h2" id="kontakt-title" data-reveal>Put vodi kroz <em>Ljubiš</em>.</h2>
+          <p class="lead" data-reveal>Oko 20 km od centra Zlatibora i skijališta Tornik, na putu ka Sirogojnu i Stopića pećini.</p>
+          <ol class="route" role="list" data-reveal>
+            <li>Iz pravca Užica vozite do Bele zemlje.</li>
+            <li>Kod Bele zemlje skrenite levo, ka Stopića pećini i Sirogojnu.</li>
+            <li>Lokalnim putem nastavite kroz Ljubiš, do Gornjeg Ljubiša.</li>
+          </ol>
+          <div class="contact__cards" data-reveal>
+            <a class="ccard" href="tel:+381695205777"><svg aria-hidden="true"><use href="#i-phone"/></svg><span><small>Telefon i WhatsApp</small>069 520 5777</span></a>
+            <a class="ccard" href="tel:+381641565161"><svg aria-hidden="true"><use href="#i-phone"/></svg><span><small>Telefon</small>064 156 5161</span></a>
+            <a class="ccard" href="mailto:boskova.voda@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><span><small>Mejl</small>boskova.voda@gmail.com</span></a>
+            <a class="ccard" href="https://www.google.com/maps/search/?api=1&amp;query=43.62632%2C19.79596" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg><span><small>GPS · otvorite mapu</small>43.62632, 19.79596</span></a>
+          </div>
+        </div>
+
+        <div class="contact__side">
+          <div class="map frame" data-reveal>
+            <iframe title="Mapa: Etno selo Boškova voda, Gornji Ljubiš" src="https://www.google.com/maps?q=43.62632,19.79596&amp;z=12&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+
+          <form class="form" data-form novalidate data-reveal>
+            <h3 class="h3">Pošaljite upit</h3>
+            <p class="form__hint">Poruka se otvara u WhatsApp-u, spremna za slanje. Za kolibe je najbrže <a href="https://secure.phobs.net/booking.php?company_id=9a7e08293f72dd264a668e784a74bc5e&amp;hotel=29f684d79c75b9c561bb0ef9c1ebdd7c" target="_blank" rel="noopener" data-book>online rezervacija</a>.</p>
+            <fieldset class="chips">
+              <legend class="sr-only">Šta vas zanima</legend>
+              <label><input type="radio" name="interest" value="sto" checked><span>Sto</span></label>
+              <label><input type="radio" name="interest" value="koliba"><span>Koliba</span></label>
+              <label><input type="radio" name="interest" value="proslava"><span>Proslava</span></label>
+              <label><input type="radio" name="interest" value="vaucer"><span>Vaučer</span></label>
+            </fieldset>
+            <div class="form__row">
+              <label class="field"><span>Ime</span><input name="name" autocomplete="name" required></label>
+              <label class="field"><span>Telefon</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+            </div>
+            <div class="form__row">
+              <label class="field"><span>Datum</span><input name="date" type="date"></label>
+              <label class="field"><span>Broj osoba</span><input name="guests" type="number" min="1" max="200" inputmode="numeric"></label>
+            </div>
+            <label class="field"><span>Poruka</span><textarea name="msg" rows="3"></textarea></label>
+            <p class="form__err" role="alert" data-form-err></p>
+            <button class="btn-book btn-book--full" type="submit"><span class="btn-book__shine" aria-hidden="true"></span><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg><span>Pošaljite preko WhatsApp-a</span></button>
+          </form>
+        </div>
       </div>
     </section>
   </main>
 
-  <!-- 12 Footer -->
-  <footer class="site-footer theme-forest" data-footer>
-    <p class="site-footer__sign display" aria-hidden="true">Boškova voda</p>
-    <div class="grid site-footer__cols">
-      <div>
-        <h2 class="label">Adresa</h2>
-        <p>Etno selo Boškova voda<br>Gornji Ljubiš, Zlatibor</p>
-        <p class="mono site-footer__geo">43.62632, 19.79596</p>
+  <!-- Footer -->
+  <footer class="ftr theme-dark">
+    <div class="wrap">
+      <div class="ftr__top">
+        <p class="ftr__sign">Boškova <em>voda</em></p>
+        <a class="btn-book btn-book--lg" href="https://secure.phobs.net/booking.php?company_id=9a7e08293f72dd264a668e784a74bc5e&amp;hotel=29f684d79c75b9c561bb0ef9c1ebdd7c" target="_blank" rel="noopener" data-book>
+          <span class="btn-book__shine" aria-hidden="true"></span>
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-cal"/></svg><span>Rezervišite boravak</span>
+          <svg class="btn-book__arr" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
       </div>
-      <div>
-        <h2 class="label">Telefon i mejl</h2>
-        <p class="mono"><a href="tel:+381695205777">069 520 5777</a><br><a href="tel:+381641565161">064 156 5161</a></p>
-        <p><a href="mailto:boskova.voda@gmail.com">boskova.voda@gmail.com</a></p>
+      <div class="ftr__cols">
+        <div><h2 class="ftr__h">Adresa</h2><p>Etno selo Boškova voda<br>Gornji Ljubiš, Zlatibor</p></div>
+        <div><h2 class="ftr__h">Kontakt</h2><p><a href="tel:+381695205777">069 520 5777</a><br><a href="tel:+381641565161">064 156 5161</a><br><a href="mailto:boskova.voda@gmail.com">boskova.voda@gmail.com</a></p></div>
+        <div><h2 class="ftr__h">Istražite</h2><p><a href="#kolibe">Kolibe</a><br><a href="#kuhinja">Kuhinja</a><br><a href="#imanje">Imanje</a><br><a href="#proslave">Proslave i vaučeri</a></p></div>
+        <div><h2 class="ftr__h">Pratite nas</h2><p><a href="https://www.instagram.com/etno_selo_boskova_voda/" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.facebook.com/boskova.voda.5" target="_blank" rel="noopener">Facebook</a></p></div>
       </div>
-      <div>
-        <h2 class="label">Pratite nas</h2>
-        <ul class="site-footer__social" role="list">
-          <li><a href="https://www.instagram.com/etno_selo_boskova_voda/" rel="noopener" target="_blank">Instagram</a></li>
-          <li><a href="https://www.facebook.com/boskova.voda.5" rel="noopener" target="_blank">Facebook</a></li>
-        </ul>
+      <div class="ftr__legal">
+        <p>© <span data-year>2026</span> Etno selo Boškova voda · Domaćinstvo Ace Dacovića</p>
+        <!-- ss-credit v1 -->
+        <a class="ss-credit" href="https://stefanstevic.rs/" target="_blank" rel="noopener">
+          <svg class="ss-credit__mark" viewBox="1 0 100 120" aria-hidden="true" focusable="false"><path d="M80 12 22 36 51 60"/><path class="ss-credit__accent" d="M51 60 80 84 22 108"/></svg>
+          <span>Izrada sajta: <span class="ss-credit__name">Stefan Stević</span></span>
+        </a>
       </div>
-    </div>
-    <div class="grid">
-      <p class="site-footer__legal">© <span data-year>2026</span> Etno selo Boškova voda</p>
     </div>
   </footer>
 
-  <!-- Plutajuća traka na telefonu -->
-  <div class="callbar" data-callbar aria-label="Brzi kontakt" role="region">
-    <a class="callbar__btn callbar__btn--call" href="tel:+381695205777">Pozovite<span class="mono">069 520 5777</span></a>
-    <a class="callbar__btn" href="https://wa.me/381695205777" target="_blank" rel="noopener">WhatsApp</a>
+  <!-- Traka za telefon -->
+  <div class="dock" data-dock>
+    <a class="dock__call" href="tel:+381695205777"><svg width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg>Pozovite</a>
+    <a class="dock__book" href="https://secure.phobs.net/booking.php?company_id=9a7e08293f72dd264a668e784a74bc5e&amp;hotel=29f684d79c75b9c561bb0ef9c1ebdd7c" target="_blank" rel="noopener" data-book><svg width="18" height="18" aria-hidden="true"><use href="#i-cal"/></svg>Rezervišite online</a>
   </div>
-
-  <!-- Lightbox galerije -->
-  <dialog class="lightbox" aria-label="Galerija" data-lightbox>
-    <figure class="lightbox__figure">
-      <img class="lightbox__img" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="" data-lightbox-img>
-      <figcaption class="lightbox__caption">
-        <span class="mono lightbox__count" data-lightbox-count aria-live="polite">01 / 12</span>
-        <span class="lightbox__alt" data-lightbox-alt></span>
-      </figcaption>
-    </figure>
-    <button class="lightbox__btn lightbox__btn--prev" type="button" data-lightbox-prev>Prethodna</button>
-    <button class="lightbox__btn lightbox__btn--next" type="button" data-lightbox-next>Sledeća</button>
-    <button class="lightbox__close" type="button" data-lightbox-close>Zatvori</button>
-  </dialog>
 </body>
 </html>

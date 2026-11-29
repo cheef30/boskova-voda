@@ -5,7 +5,6 @@ Pravi podskupove fontova za sajt (samo znakovi koje sajt koristi).
    fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf      -> fraunces.ttf
    fraunces/Fraunces-Italic[SOFT,WONK,opsz,wght].ttf -> fraunces-italic.ttf
    manrope/Manrope[wght].ttf                        -> manrope.ttf
-   ibmplexmono/IBMPlexMono-Regular.ttf              -> plexmono.ttf
 2. pip install fonttools brotli
 3. python tools/subset-fonts.py <folder_sa_originalima> assets/fonts
 
@@ -22,7 +21,6 @@ jobs = [
     ("fraunces.ttf", "fraunces.woff2", {"SOFT": 50, "WONK": 0, "wght": (300, 400), "opsz": (9, 144)}),
     ("fraunces-italic.ttf", "fraunces-italic.woff2", {"SOFT": 50, "WONK": 0, "wght": (300, 400), "opsz": (9, 144)}),
     ("manrope.ttf", "manrope.woff2", {"wght": (400, 600)}),
-    ("plexmono.ttf", "plex-mono.woff2", None),
 ]
 for name, target, limits in jobs:
     font = TTFont(f"{src}/{name}")
