@@ -37,14 +37,14 @@ Ovaj link Phobs sam preusmerava na stranu sa dostupnošću za tekući datum, pa 
 | Tekstovi, jelovnik, kolibe | `index.html` |
 | Telefoni, mejl | `index.html` (Ctrl+F `5205777`) |
 | WhatsApp broj na koji stiže upit iz forme | `assets/js/site.js`, konstanta `WHATSAPP` |
-| Boje i fontovi | `assets/css/site.css`, blok `:root` |
+| Boje (tamna, slonovača, terakota) i fontovi | `assets/css/site.css`, blok `:root` |
 | Fotografije | `assets/img/` |
 
 ## Fotografije
 
-Fotografije su sa postojećeg sajta boskovavoda.co.rs, uvećane i ujednačene po tonu. Originali su male rezolucije (do 650 px), pa je za najbolji utisak preporuka da se zamene novijim snimcima u većoj rezoluciji, pod istim imenima fajlova. Hero (`hero-noc.jpg`) je 2200 px i dovoljno je oštar.
+Fotografije su od vlasnika (sirov materijal je u folderu `slike/`, koji nije u git-u). Obrađene su (ispravljena žuta boja enterijera, kontrast, oštrina) i sačuvane u dve veličine: `assets/img/ime.jpg` (do 2000 px) i `assets/img/thumb/ime.jpg` (900 px, za galeriju i traku „Pogledajte unutra”; pun snimak se otvara u lightbox-u preko `data-full`).
 
-Ako se doda video za hero, ide u `assets/img/hero.mp4` i u `index.html` umesto `<img>` u `.hero__bg` stavlja se `<video autoplay muted loop playsinline poster="assets/img/hero-noc.jpg">`.
+Naslovna smenjuje četiri fotografije (blok `data-slides` u `index.html`). Ako se doda video, ide u `assets/video/hero.mp4` i u `.hero__slides` umesto slika stavlja se `<video autoplay muted loop playsinline poster="assets/img/hero-noc.jpg">`.
 
 ## Domen
 

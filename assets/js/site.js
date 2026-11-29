@@ -43,6 +43,52 @@
   }
   onScroll();
 
+  /* Naslovna: smena fotografija */
+  var slides = $$('[data-slides] img');
+  var dots = $$('[data-dots] i');
+  if (slides.length > 1 && !reduce) {
+    var si = 0;
+    var next = function () {
+      var prev = slides[si];
+      si = (si + 1) % slides.length;
+      var img = slides[si];
+      img.loading = 'eager';
+      slides.forEach(function (s) { s.classList.remove('was-on'); });
+      prev.classList.add('was-on');
+      prev.classList.remove('is-on');
+      img.classList.remove('is-kb');
+      void img.offsetWidth;
+      img.classList.add('is-on', 'is-kb');
+      dots.forEach(function (d, k) { d.classList.toggle('is-on', k === si); });
+      setTimeout(function () { prev.classList.remove('was-on'); }, 2100);
+    };
+    window.addEventListener('load', function () {
+      slides.slice(1).forEach(function (s) { s.loading = 'eager'; });
+    });
+    setInterval(function () { if (!document.hidden) next(); }, 7000);
+  } else {
+    dots.forEach(function (d) { d.style.display = 'none'; });
+  }
+
+  /* Traka sa enterijerima */
+  var rail = $('[data-rail]');
+  if (rail) {
+    var rp = $('[data-rail-prev]'), rn = $('[data-rail-next]');
+    var step = function (dir) {
+      var li = rail.querySelector('li');
+      rail.scrollBy({ left: dir * (li ? li.offsetWidth * 1.5 : 400), behavior: reduce ? 'auto' : 'smooth' });
+    };
+    var upd = function () {
+      rp.disabled = rail.scrollLeft < 8;
+      rn.disabled = rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 8;
+    };
+    rp.addEventListener('click', function () { step(-1); });
+    rn.addEventListener('click', function () { step(1); });
+    rail.addEventListener('scroll', upd, { passive: true });
+    window.addEventListener('resize', upd);
+    upd();
+  }
+
   /* Pojavljivanje pri skrolu */
   var revealEls = $$('[data-reveal], .masonry li');
   if ('IntersectionObserver' in window && !reduce) {
@@ -86,20 +132,23 @@
 
   /* Galerija i lightbox */
   var lb = $('[data-lightbox]');
-  var items = $$('[data-gallery] img');
+  var items = [];
   var cur = 0;
   function show(i) {
     cur = (i + items.length) % items.length;
     var img = items[cur];
     var big = $('[data-lb-img]');
-    big.src = img.currentSrc || img.src;
+    big.src = img.getAttribute('data-full') || img.currentSrc || img.src;
     big.alt = img.alt;
     $('[data-lb-cap]').textContent = img.alt + '  ·  ' + (cur + 1) + ' / ' + items.length;
   }
   if (lb && lb.showModal) {
-    items.forEach(function (img, i) {
-      img.parentElement.setAttribute('aria-label', 'Otvorite fotografiju: ' + img.alt);
-      img.parentElement.addEventListener('click', function () { show(i); lb.showModal(); });
+    $$('[data-gallery]').forEach(function (group) {
+      var imgs = $$('img', group);
+      imgs.forEach(function (img, i) {
+        img.parentElement.setAttribute('aria-label', 'Otvorite fotografiju: ' + img.alt);
+        img.parentElement.addEventListener('click', function () { items = imgs; show(i); lb.showModal(); });
+      });
     });
     $('[data-lb-close]').addEventListener('click', function () { lb.close(); });
     $('[data-lb-prev]').addEventListener('click', function () { show(cur - 1); });
