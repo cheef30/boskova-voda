@@ -51,7 +51,7 @@
   var useVideo = video && !reduce && !conn.saveData;
   var slideTimer = null;
   if (useVideo) {
-    video.src = video.getAttribute(window.innerWidth > 1100 ? 'data-src-lg' : 'data-src-sm');
+    video.src = video.getAttribute(window.innerWidth / window.innerHeight < 0.9 ? 'data-src-sm' : 'data-src-lg');
     video.addEventListener('playing', function () {
       video.classList.add('is-playing');
       if (slideTimer) clearInterval(slideTimer);
